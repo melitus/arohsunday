@@ -1,6 +1,7 @@
 /* Seals: an engraved rosette drawn from the SHA-256 hash of a text.
    The same text always gives the same seal; one changed letter gives another.
-   Any element with data-seal="Some text" is filled in by main.js. */
+   Any element with data-seal="Some text" is filled in by main.js.
+   Add data-frame for the slim ring used around the portrait. */
 (function () {
   const TAU = Math.PI * 2;
 
@@ -39,13 +40,18 @@
     );
   }
 
+  /* A slim frame for a round photo: one fine ring near the edge, petals still chosen by the hash. */
+  function frame(b) {
+    return ring(91.5, 5.5 + (b[0] % 3) / 2, 30 + (b[1] % 12), 0.8, 3 + (b[3] % 4), 9);
+  }
+
   async function draw(el, text) {
     const bytes = await hash(text);
     const size = el.dataset.density ? Number(el.dataset.density) : 1;
     const width = el.dataset.stroke || 0.9;
     el.innerHTML =
       '<svg viewBox="-100 -100 200 200" aria-hidden="true" focusable="false">' +
-      '<path fill="none" stroke-width="' + width + '" d="' + path(bytes, size) + '"/></svg>';
+      '<path fill="none" stroke-width="' + width + '" d="' + ('frame' in el.dataset ? frame(bytes) : path(bytes, size)) + '"/></svg>';
     return bytes;
   }
 

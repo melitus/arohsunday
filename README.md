@@ -58,6 +58,7 @@ The look comes from certificate engraving: white paper, dark ink, and two printi
 Each seal is drawn in the browser from the SHA-256 hash of a name, so the same text always gives the same seal.
 
 - **Add a seal anywhere:** `<div class="seal" data-seal="Project name"></div>`
+- **Portrait frame:** the same seal with `data-frame`, which draws one slim ring around the photo.
 - **Hero numbers** (years, certifications, products, domains) come from `data/profile.json`. The values in `index.html` are the fallback.
 - **Colours, spacing and type** are set at the top of `css/styles.css`.
 

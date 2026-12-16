@@ -85,9 +85,9 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .headline { max-width: 30em; font-size: 21px; line-height: 1.45; }
 .place { color: var(--soft); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.hero-seal { position: relative; aspect-ratio: 1; max-width: 640px; width: 100%; justify-self: end; }
-.hero-seal .seal { position: absolute; inset: -2%; }
-.hero-seal img { position: absolute; inset: 32.5%; width: 35%; height: 35%; border-radius: 50%; object-fit: cover; object-position: 50% 10%; }
+.hero-seal { position: relative; aspect-ratio: 1; max-width: 420px; width: 100%; justify-self: center; }
+.hero-seal .seal { position: absolute; inset: 0; }
+.hero-seal img { position: absolute; inset: 9%; width: 82%; height: 82%; border-radius: 50%; object-fit: cover; object-position: 50% 10%; }
 .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1.5px solid var(--ink); }
 .stats div { display: flex; flex-direction: column-reverse; padding: 18px 16px 26px 0; }
 .stats dd { font-size: clamp(40px, 4.4vw, 60px); line-height: 1; letter-spacing: -0.03em; font-weight: 700; }
@@ -272,7 +272,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 @media (max-width: 760px) {
   .hero > .wrap:first-child, .verify .wrap, .about, .impact, .research-grid { grid-template-columns: minmax(0, 1fr); }
   .hero > .wrap:first-child { gap: 32px; padding-top: 28px; }
-  .hero-seal { justify-self: center; max-width: 460px; }
+  .hero-seal { justify-self: center; max-width: 320px; }
   .headline { font-size: 19px; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stats div { padding-block: 16px; }
