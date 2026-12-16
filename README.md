@@ -2,7 +2,7 @@
 
 Intent-driven personal portfolio site for [Aroh Sunday](https://github.com/melitus), hosted on GitHub Pages.
 
-**Live site:** https://melitus.github.io/sunday.aroh/
+**Live site:** https://melitus.github.io/arohsunday/
 
 ## Deploy to GitHub Pages
 
@@ -10,7 +10,7 @@ Intent-driven personal portfolio site for [Aroh Sunday](https://github.com/melit
 2. Go to **Settings → Pages** in the repository.
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
 4. Select branch **`main`** and folder **`/ (root)`**.
-5. Save — your site will be live at `https://melitus.github.io/sunday.aroh/` within a few minutes.
+5. Save — your site will be live at `https://melitus.github.io/arohsunday/` within a few minutes.
 6. Enable **Enforce HTTPS** under Pages settings.
 
 ## SEO & Google Search Console
@@ -18,9 +18,9 @@ Intent-driven personal portfolio site for [Aroh Sunday](https://github.com/melit
 After deploying, register the site with Google:
 
 1. Go to [Google Search Console](https://search.google.com/search-console).
-2. Add property: `https://melitus.github.io/sunday.aroh/`
+2. Add property: `https://melitus.github.io/arohsunday/`
 3. Verify ownership (HTML file upload or meta tag method).
-4. Submit sitemap: `https://melitus.github.io/sunday.aroh/sitemap.xml`
+4. Submit sitemap: `https://melitus.github.io/arohsunday/sitemap.xml`
 5. Use **URL Inspection** → **Request indexing** on the homepage.
 
 **Also link this site from your profiles** (critical for name searches):
@@ -61,6 +61,7 @@ Each seal is drawn in the browser from the SHA-256 hash of a name, so the same t
 - **Portrait frame:** the same seal with `data-frame`, which draws one slim ring around the photo.
 - **Hero numbers** (years, certifications, products, domains) come from `data/profile.json`. The values in `index.html` are the fallback.
 - **Colours, spacing and type** are set at the top of `css/styles.css`.
+- **After changing a style or script,** raise the `?v=` number on its link in `index.html`, so browsers load the new file instead of a saved old one.
 
 Seals need `https` or `localhost`, which GitHub Pages and the local preview both provide.
 
