@@ -52,6 +52,17 @@ python3 -m http.server 8080
 
 Then visit `http://localhost:8080`.
 
+## Design
+
+The look comes from certificate engraving: white paper, dark ink, and two printing inks (rose and teal).
+Each seal is drawn in the browser from the SHA-256 hash of a name, so the same text always gives the same seal.
+
+- **Add a seal anywhere:** `<div class="seal" data-seal="Project name"></div>`
+- **Hero numbers** (years, certifications, products, domains) come from `data/profile.json`. The values in `index.html` are the fallback.
+- **Colours, spacing and type** are set at the top of `css/styles.css`.
+
+Seals need `https` or `localhost`, which GitHub Pages and the local preview both provide.
+
 ## Structure
 
 ```
@@ -59,14 +70,17 @@ Then visit `http://localhost:8080`.
 ├── robots.txt              # Crawler instructions
 ├── sitemap.xml             # URL map for search engines
 ├── css/styles.css
-├── js/main.js
+├── js/
+│   ├── seal.js             # Draws a seal from any text
+│   └── main.js             # Menu, seal check, job details, hero numbers
 ├── assets/
 │   └── images/
-│       ├── profile.jpg     # Optimized profile photo
-│       ├── profile.webp    # WebP variant
-│       ├── favicon.jpg     # Favicon
-│       ├── background.png  # Hero banner
-│       └── CM5_CONTRIBUTOR_VISUAL_1_TWITTER.png
+│       ├── profile.jpg / .webp
+│       ├── pitch.jpg / .webp
+│       ├── xrpl-magazine-5.webp   # Light copy used on the page
+│       ├── CM5_CONTRIBUTOR_VISUAL_1_TWITTER.png   # Original, used as fallback
+│       ├── favicon.jpg
+│       └── background.png  # Previous hero banner, no longer shown
 └── data/
     └── profile.json
 ```

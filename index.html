@@ -110,749 +110,634 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="icon" href="assets/images/favicon.jpg" type="image/jpeg">
+  <meta name="theme-color" content="#ffffff">
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
-    <nav class="navbar" id="navbar">
-      <a href="#home" class="logo">Aroh Sunday</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#about" data-nav="about">About</a></li>
-      <li><a href="#skills" data-nav="skills">Skills</a></li>
-      <li><a href="#projects" data-nav="projects">Work</a></li>
-      <li><a href="#publications" data-nav="publications">Research</a></li>
-      <li><a href="#experience" data-nav="experience">Experience</a></li>
-      <li><a href="#stack" data-nav="stack">Stack</a></li>
-      <li><a href="#contact" data-nav="contact" class="nav-cta">Contact</a></li>
-    </ul>
+  <svg width="0" height="0" class="defs" aria-hidden="true" focusable="false"><defs>
+    <linearGradient id="seal-ink" gradientUnits="userSpaceOnUse" x1="-70" y1="-70" x2="70" y2="70"><stop offset=".34" stop-color="#c2255c"/><stop offset=".66" stop-color="#0b6e69"/></linearGradient>
+    <linearGradient id="seal-light" gradientUnits="userSpaceOnUse" x1="-70" y1="-70" x2="70" y2="70"><stop offset=".34" stop-color="#ff9dbd"/><stop offset=".66" stop-color="#8fd6cf"/></linearGradient>
+  </defs></svg>
+
+  <nav class="navbar" id="navbar" aria-label="Main">
+    <div class="wrap">
+      <a href="#home" class="logo"><span class="seal" data-seal="Aroh Sunday" data-stroke="1.4" aria-hidden="true"></span>Aroh Sunday</a>
+      <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-nav="about">About</a></li>
+        <li><a href="#skills" data-nav="skills">Skills</a></li>
+        <li><a href="#projects" data-nav="projects">Work</a></li>
+        <li><a href="#publications" data-nav="publications">Research</a></li>
+        <li><a href="#experience" data-nav="experience">Experience</a></li>
+        <li><a href="#stack" data-nav="stack">Stack</a></li>
+        <li><a href="#education" data-nav="education">Education</a></li>
+        <li><a href="#contact" data-nav="contact">Contact</a></li>
+      </ul>
+    </div>
   </nav>
 
   <header class="hero" id="home">
-    <div class="hero-banner hero-enter" style="--enter-order: 0">
-      <picture>
-        <source media="(max-width: 768px)" srcset="assets/images/background.png">
-        <img
-          src="assets/images/background.png"
-          alt="Aroh Sunday — Backend Engineer in Montreal, building scalable distributed systems, production AI, and secure blockchain"
-          class="hero-banner-img"
-          width="1983"
-          height="793"
-          fetchpriority="high"
-          decoding="async"
-        >
-      </picture>
-      <div class="hero-banner-fade" aria-hidden="true"></div>
-    </div>
-
-    <div class="hero-body">
-      <div class="container hero-layout">
-        <div class="hero-intro">
-          <div class="profile-wrapper hero-enter" style="--enter-order: 1">
-            <picture>
-              <source srcset="assets/images/profile.webp" type="image/webp">
-              <img src="assets/images/profile.jpg" alt="Aroh Sunday — Backend Engineer, Montreal, Canada" class="profile-photo" width="120" height="120">
-            </picture>
-          </div>
-          <span class="role-pill hero-enter" style="--enter-order: 2">Senior Backend Engineer</span>
-          <h1 class="hero-enter" style="--enter-order: 3">Aroh Sunday</h1>
-          <p class="headline hero-enter" style="--enter-order: 4">I build backend systems that scale, AI that ships, and protocols that earn trust</p>
-          <p class="hero-bio hero-enter" style="--enter-order: 5">I design and build distributed systems, production AI pipelines, and blockchain trust layers. 9+ years architecting systems across fintech, healthcare, logistics, climate tech, and research.</p>
-          <p class="location hero-enter" style="--enter-order: 6">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Montreal, Quebec, Canada
-          </p>
-
-          <div class="hero-stats hero-enter" style="--enter-order: 7">
-            <div class="stat-item">
-              <span class="stat-number" data-target="9">0</span><span class="stat-suffix">+</span>
-              <span class="stat-label">Years building</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number" data-target="12">0</span><span class="stat-suffix">+</span>
-              <span class="stat-label">Certifications</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number" data-target="6">0</span><span class="stat-suffix">+</span>
-              <span class="stat-label">Products shipped</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number" data-target="5">0</span>
-              <span class="stat-label">Industry domains</span>
-            </div>
-          </div>
-
-          <p class="current-role hero-enter" style="--enter-order: 8">Research intern @ <strong>BusPas Inc.</strong>, <a href="https://se4ai.org/" target="_blank" rel="noopener noreferrer">SE4AI CREATE</a> Fellow, Research student @ <strong>Polytechnique Montréal</strong></p>
-
-          <div class="hero-actions hero-enter" style="--enter-order: 9">
-            <a href="#contact" class="btn btn-primary">Get in Touch</a>
-            <a href="https://github.com/melitus" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
-            <a href="https://scholar.google.com/citations?user=jzp04ekAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Scholar</a>
-          </div>
-        </div>
-
-        <div class="arch-diagram hero-enter" style="--enter-order: 10" aria-label="Backend system architecture diagram">
-          <p class="arch-label">system.architecture<span class="arch-live-dot"></span></p>
-          <div class="arch-flow" id="archFlow">
-            <div class="arch-node" data-step="0"><span class="arch-icon">📱</span><span class="arch-name">Client</span><span class="arch-pulse"></span></div>
-            <div class="arch-arrow" data-step="0"><span class="arch-arrow-line"></span><span class="arch-arrow-head">▼</span></div>
-            <div class="arch-node" data-step="1"><span class="arch-icon">🔀</span><span class="arch-name">API Gateway</span><span class="arch-pulse"></span></div>
-            <div class="arch-arrow" data-step="1"><span class="arch-arrow-line"></span><span class="arch-arrow-head">▼</span></div>
-            <div class="arch-node" data-step="2"><span class="arch-icon">🔐</span><span class="arch-name">Auth / IAM</span><span class="arch-pulse"></span></div>
-            <div class="arch-arrow" data-step="2"><span class="arch-arrow-line"></span><span class="arch-arrow-head">▼</span></div>
-            <div class="arch-node" data-step="3"><span class="arch-icon">⚙️</span><span class="arch-name">Microservices</span><span class="arch-pulse"></span></div>
-            <div class="arch-arrow" data-step="3"><span class="arch-arrow-line"></span><span class="arch-arrow-head">▼</span></div>
-            <div class="arch-node" data-step="4"><span class="arch-icon">📨</span><span class="arch-name">Event Queue</span><span class="arch-pulse"></span></div>
-            <div class="arch-arrow" data-step="4"><span class="arch-arrow-line"></span><span class="arch-arrow-head">▼</span></div>
-            <div class="arch-node" data-step="5"><span class="arch-icon">🗄️</span><span class="arch-name">Data Layer</span><span class="arch-pulse"></span></div>
-            <div class="arch-arrow" data-step="5"><span class="arch-arrow-line"></span><span class="arch-arrow-head">▼</span></div>
-            <div class="arch-node" data-step="6"><span class="arch-icon">🧠</span><span class="arch-name">AI / ML</span><span class="arch-pulse"></span></div>
-            <div class="arch-arrow" data-step="6"><span class="arch-arrow-line"></span><span class="arch-arrow-head">▼</span></div>
-            <div class="arch-node" data-step="7"><span class="arch-icon">☁️</span><span class="arch-name">Cloud Infra</span><span class="arch-pulse"></span></div>
-          </div>
+    <div class="wrap">
+      <div class="hero-text">
+        <h1><span>Aroh Sunday</span> Systems that prove what they say</h1>
+        <p class="headline">I build backend systems that scale, AI that ships, and protocols that earn trust</p>
+        <p class="place">Senior Backend Engineer<br>Montreal, Quebec, Canada</p>
+        <div class="actions">
+          <a href="#contact" class="btn solid">Get in Touch</a>
+          <a href="https://github.com/melitus" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+          <a href="https://scholar.google.com/citations?user=jzp04ekAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="btn">Scholar</a>
         </div>
       </div>
-
-      <a href="#about" class="scroll-hint hero-enter" style="--enter-order: 11" aria-label="Scroll to about section">
-        <span>scroll</span>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </a>
+      <div class="hero-seal">
+        <div class="seal" data-seal="Aroh Sunday" data-density="2.4" data-stroke=".32" aria-hidden="true"></div>
+        <picture>
+          <source srcset="assets/images/profile.webp" type="image/webp">
+          <img src="assets/images/profile.jpg" alt="Aroh Sunday — Backend Engineer, Montreal, Canada" width="343" height="480" fetchpriority="high">
+        </picture>
+      </div>
+    </div>
+    <div class="wrap">
+      <dl class="stats">
+        <div><dt>Years building</dt><dd><span data-stat="yearsExperience">15</span>+</dd></div>
+        <div><dt>Certifications</dt><dd><span data-stat="totalCertifications">13</span>+</dd></div>
+        <div><dt>Products shipped</dt><dd><span data-stat="productsShipped">6</span>+</dd></div>
+        <div><dt>Industry domains</dt><dd><span data-stat="industryDomains">5</span></dd></div>
+      </dl>
     </div>
   </header>
 
-  <main>
-    <section class="section about-section" id="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Background</span>
-          <h2>About Me</h2>
+  <main id="main">
+    <section class="verify" id="verify" aria-labelledby="verify-title">
+      <div class="wrap">
+        <div class="verify-text">
+          <h2 id="verify-title">Change one letter and the seal no longer matches</h2>
+          <p>My seal is drawn from the SHA-256 hash of my name. The same text always draws the same seal, and the smallest change draws a different one. Blockchains use the same idea to catch tampering.</p>
+          <label for="sealText">Text to seal</label>
+          <div class="try">
+            <input id="sealText" type="text" value="Aroh Sunday" maxlength="60" autocomplete="off" spellcheck="false">
+            <button type="button" id="sealChange">Change a letter</button>
+          </div>
         </div>
-        <div class="about-layout">
-          <div class="about-copy">
-            <p class="about-intro">
-              <strong>Aroh Sunday</strong> is a senior backend engineer based in Montreal, Quebec, Canada — known for production AI pipelines, distributed systems, and blockchain trust protocols. Projects include <a href="https://gamevoc.africa/">GameVoc Africa</a>, <a href="https://www.cribmd.com/">CribMD</a>, <a href="https://www.greenant.ai/">GreenAnt</a>, <a href="https://righttouse.com/">RYTU (Right to Use)</a>, and contributions to the <a href="https://issuu.com/xrplcommons/docs/xrpl_community_mag_5_-_defi_expectations?fr=xKAE9_zU1NQ">XRPL Commons Magazine</a>.
-            </p>
+        <div class="verify-seals">
+          <figure><div class="seal light" data-seal="Aroh Sunday" aria-hidden="true"></div><figcaption>Original<code id="hashA"></code></figcaption></figure>
+          <figure><div class="seal light" id="sealB" aria-hidden="true"></div><figcaption>Yours<code id="hashB"></code></figcaption></figure>
+          <p class="verdict" id="verdict" role="status">The seals match</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About Me</h2>
+        <div class="about">
+          <div class="copy">
+            <p class="lead">I design and build distributed systems, production AI pipelines, and blockchain trust layers. 9+ years architecting systems across fintech, healthcare, logistics, climate tech, and research.</p>
+            <p><strong>Aroh Sunday</strong> is a senior backend engineer based in Montreal, Quebec, Canada — known for production AI pipelines, distributed systems, and blockchain trust protocols. Projects include <a href="https://gamevoc.africa/">GameVoc Africa</a>, <a href="https://www.cribmd.com/">CribMD</a>, <a href="https://www.greenant.ai/">GreenAnt</a>, <a href="https://righttouse.com/">RYTU (Right to Use)</a>, and contributions to the <a href="https://issuu.com/xrplcommons/docs/xrpl_community_mag_5_-_defi_expectations?fr=xKAE9_zU1NQ">XRPL Commons Magazine</a>.</p>
             <p>My work sits at the intersection of backend architecture, cloud infrastructure, and intelligent systems. I architect microservices, design event-driven pipelines, build AI-powered workflows, and develop smart contracts that solve real trust problems.</p>
-            <p>Currently at BusPas Inc. through Mitacs Accelerate, I build MAS-DQA — a multi-agent framework for verifiable data quality in mobility streams. As an <a href="https://se4ai.org/" target="_blank" rel="noopener noreferrer">SE4AI CREATE</a> Graduate Fellow at Polytechnique Montréal, I engineer AI-based software systems for production environments.</p>
           </div>
-          <div class="terminal-block" id="terminalBlock">
-            <div class="terminal-line"><span class="terminal-prompt">❯</span> <span class="terminal-text" data-typed="name → Aroh Sunday"></span></div>
-            <div class="terminal-line"><span class="terminal-prompt">❯</span> <span class="terminal-text" data-typed="role → Senior Backend Engineer"></span></div>
-            <div class="terminal-line"><span class="terminal-prompt">❯</span> <span class="terminal-text" data-typed="location → Montreal, Canada"></span></div>
-            <div class="terminal-line"><span class="terminal-prompt">❯</span> <span class="terminal-text" data-typed="experience → 15+ years"></span></div>
-            <div class="terminal-line"><span class="terminal-prompt">❯</span> <span class="terminal-text" data-typed="education → Polytechnique Montréal (M.Eng)"></span></div>
-            <div class="terminal-line"><span class="terminal-prompt">❯</span> <span class="terminal-text" data-typed="certifications → AWS · Solidity · Terraform · MongoDB"></span></div>
-            <div class="terminal-line"><span class="terminal-prompt">❯</span> <span class="terminal-text" data-typed="focus → Distributed Systems, Production AI, Web3"></span></div>
-            <div class="terminal-line terminal-cursor-line"><span class="terminal-prompt">❯</span> <span class="cursor-blink">_</span></div>
+          <dl class="facts">
+            <div><dt>Name</dt><dd>Aroh Sunday</dd></div>
+            <div><dt>Role</dt><dd>Senior Backend Engineer</dd></div>
+            <div><dt>Location</dt><dd>Montreal, Canada</dd></div>
+            <div><dt>Experience</dt><dd>15+ years</dd></div>
+            <div><dt>Education</dt><dd>Polytechnique Montréal (M.Eng)</dd></div>
+            <div><dt>Certifications</dt><dd>AWS · Solidity · Terraform · MongoDB</dd></div>
+            <div><dt>Focus</dt><dd>Distributed Systems, Production AI, Web3</dd></div>
+          </dl>
+        </div>
+        <div class="impact">
+          <blockquote>I architect backend systems that power real-world applications, improve trust, and drive measurable impact at the intersection of AI and Blockchain.</blockquote>
+          <dl>
+            <div><dt>Increase in digital certification trust</dt><dd>95%</dd></div>
+            <div><dt>Scalability through microservices</dt><dd>10×</dd></div>
+            <div><dt>Infrastructure cost reduction</dt><dd>70%</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="now" id="now">
+      <div class="seal light" data-seal="MAS-DQA" data-density="2" data-stroke=".3" aria-hidden="true"></div>
+      <div class="wrap">
+        <h2>Is the bus really where the data says it is?</h2>
+        <p>Currently at BusPas Inc. through Mitacs Accelerate, I build MAS-DQA — a multi-agent framework for verifiable data quality in mobility streams. As an <a href="https://se4ai.org/" target="_blank" rel="noopener noreferrer">SE4AI CREATE</a> Graduate Fellow at Polytechnique Montréal, I engineer AI-based software systems for production environments.</p>
+        <p class="roles">Research intern @ <strong>BusPas Inc.</strong>, <a href="https://se4ai.org/" target="_blank" rel="noopener noreferrer">SE4AI CREATE</a> Fellow, Research student @ <strong>Polytechnique Montréal</strong></p>
+        <ol>
+          <li><b>Take it in</b>Kafka and Flink carry 10K+ events a second from transit agencies.</li>
+          <li><b>Profile it</b>Quality thresholds tune themselves as the stream changes.</li>
+          <li><b>Question it</b>A language model asks if a GTFS-RT message makes sense, not only if it parses.</li>
+          <li><b>Settle it</b>When two sources disagree, a trust-aware protocol reconciles them.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Core Expertise</h2>
+        <p class="sub">The domains and disciplines I work across: building scalable distributed systems, reliable AI and secure blockchain. Secure systems that build trust.</p>
+        <div class="skills">
+          <article><h3>Distributed Systems</h3><p>Microservices, event-driven architecture, Kafka, and scalable API platforms</p></article>
+          <article><h3>Production AI</h3><p>LLM pipelines, agentic AI, multi-agent systems, and reliable ML deployment</p></article>
+          <article><h3>Backend Platforms</h3><p>Node.js, TypeScript, NestJS, Python, FastAPI, Java, Rust, GraphQL, and gRPC</p></article>
+          <article><h3>Cloud Infrastructure</h3><p>AWS, GCP, Azure, Docker, Kubernetes, and production deployment at scale</p></article>
+          <article><h3>Web3 &amp; Blockchain</h3><p>Solidity, smart contracts, XRPL, DeFi, IPFS, and trust protocols</p></article>
+          <article><h3>Data &amp; Research</h3><p>Real-time streams, data quality governance, Flink, and academic research</p></article>
+        </div>
+        <h3 class="path-title">The path a request takes through what I build</h3>
+        <ol class="path"><li>Client</li><li>API Gateway</li><li>Auth / IAM</li><li>Microservices</li><li>Event Queue</li><li>Data Layer</li><li>AI / ML</li><li>Cloud Infra</li></ol>
+      </div>
+    </section>
+
+    <section class="work" id="projects">
+      <div class="wrap">
+        <h2>Featured Work</h2>
+        <p class="sub">Selected projects and research collaborations across industry, academia, and blockchain. Each one carries a seal drawn from its name.</p>
+        <div class="group">
+          <h3>Nine built for trust</h3>
+          <div class="projects">
+            <article class="project">
+              <div class="seal" data-seal="GameVoc Africa" aria-hidden="true"></div>
+              <div>
+                <h4>GameVoc Africa</h4>
+                <p class="kind">Research<span class="proves">Proves a learned skill</span></p>
+                <p>Interactive AI-powered vocational learning platform with gamified missions, micro-credentials, and blockchain-verified certifications.</p>
+                <ul class="tags"><li>Python</li><li>AI</li><li>Blockchain</li><li>Micro-credentials</li></ul>
+                <a class="more" href="https://gamevoc.africa/" target="_blank" rel="noopener noreferrer">gamevoc.africa</a>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="RYTU" aria-hidden="true"></div>
+              <div>
+                <h4>RYTU (Right to Use)</h4>
+                <p class="kind">Web3 / IP Rights<span class="proves">Proves who holds the rights</span></p>
+                <p>Built during the XRPL Commons Aquarium residency in Paris, France — a programmable IP rights layer on XRPL for DeFi and digital asset provenance.</p>
+                <ul class="tags"><li>XRPL</li><li>DeFi</li><li>Hooks</li><li>Smart Contracts</li><li>IP Rights</li></ul>
+                <a class="more" href="https://righttouse.com/" target="_blank" rel="noopener noreferrer">righttouse.com</a>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="E-Cert" aria-hidden="true"></div>
+              <div>
+                <h4>E-Cert</h4>
+                <p class="kind">Blockchain · E-Certification<span class="proves">Proves a certificate is real</span></p>
+                <p>Decentralized certification platform with role-based smart contracts for certificate minting, revocation, and cryptographic verification.</p>
+                <ul class="tags"><li>Solidity</li><li>Node.js</li><li>Web3</li><li>Truffle</li><li>MetaMask</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="MFSSIA" aria-hidden="true"></div>
+              <div>
+                <h4>MFSSIA</h4>
+                <p class="kind">Blockchain · Identity<span class="proves">Proves an identity</span></p>
+                <p>Multi-Factor Self-Sovereign Identity Authentication with oracle attestations, policy-based challenge sets, and DAO-governed trust rules.</p>
+                <ul class="tags"><li>Node.js</li><li>NestJS</li><li>Solidity</li><li>Chainlink</li><li>DKG</li><li>EigenLayer</li><li>React</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="LogisticsBDT" aria-hidden="true"></div>
+              <div>
+                <h4>LogisticsBDT</h4>
+                <p class="kind">Blockchain · Supply Chain<span class="proves">Proves a product is genuine</span></p>
+                <p>Blockchain-based product for counterfeit product tracking using NFTs and Logistics Blockchain Digital Twin for tamper-evident product state attestations.</p>
+                <ul class="tags"><li>Python</li><li>Robonomics</li><li>Polkadot</li><li>web3.js</li><li>IPFS</li><li>NFT</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="HouseAfrica" aria-hidden="true"></div>
+              <div>
+                <h4>HouseAfrica</h4>
+                <p class="kind">PropTech<span class="proves">Opens up the housing market</span></p>
+                <p>Real estate and property technology platform bringing transparency and digital infrastructure to African housing markets.</p>
+                <ul class="tags"><li>Node.js</li><li>NestJS</li><li>Rust</li><li>Stellar</li><li>Solidity</li></ul>
+                <a class="more" href="https://houseafrica.io/" target="_blank" rel="noopener noreferrer">houseafrica.io</a>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="LandlordsBypass" aria-hidden="true"></div>
+              <div>
+                <h4>LandlordsBypass</h4>
+                <p class="kind">PropTech<span class="proves">Verifies the landlord</span></p>
+                <p>Built a secure, subscription-based real estate marketplace connecting verified landlords with buyers, renters, and lodgers — with payments, property verification, fraud detection, and role-based admin workflows.</p>
+                <ul class="tags"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Prisma</li><li>Redis</li><li>Docker</li><li>Cloud</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="Estonian Knowledge Graph" aria-hidden="true"></div>
+              <div>
+                <h4>Estonian Economic Development Knowledge Graph</h4>
+                <p class="kind">Research · Knowledge Graph<span class="proves">Controls who opens the data</span></p>
+                <p class="meta">Tallinn University (BFM) · Estonian Ministry of Economic Affairs (MKM)</p>
+                <p>Prototyped the MKM DAO for access control on the Decentralized Knowledge Graph and built the NLP pipeline that structures raw economic media into governed graph entries.</p>
+                <ul class="tags"><li>DKG</li><li>DAO</li><li>NLP</li><li>Knowledge Graph</li><li>ML</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="Project NOVA" aria-hidden="true"></div>
+              <div>
+                <h4>Project NOVA — NIMASA Enterprise Solutions</h4>
+                <p class="kind">Enterprise<span class="proves">Keeps an audit trail</span></p>
+                <p>Enterprise digital solutions for Nigeria's maritime authority — real-time executive dashboards for budget &amp; KPI monitoring, SLA-driven incident &amp; ticket workflows, and secure role-based archiving with audit trails.</p>
+                <ul class="tags"><li>Node.js</li><li>NestJS</li><li>React</li><li>Redis</li><li>REST API</li><li>Docker</li><li>Kubernetes</li><li>Cloud</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="group">
+          <h3>Eight built for scale</h3>
+          <div class="projects">
+            <article class="project">
+              <div class="seal" data-seal="BusPas" aria-hidden="true"></div>
+              <div>
+                <h4>Smart Mobility Streaming Platform — BusPas</h4>
+                <p class="kind">Mobility</p>
+                <p>Co-designed and developed a modular, event-driven data platform for real-time smart mobility analytics, integrating transit data ingestion, stream processing, normalization, search, and observability. Built the pipeline around Apache NiFi and Apache Kafka, with Elasticsearch/Kibana for analytics and Prometheus/Grafana for monitoring.</p>
+                <ul class="tags"><li>Apache NiFi</li><li>Apache Kafka</li><li>Python</li><li>Docker</li><li>Elasticsearch</li><li>Logstash</li><li>Kibana</li><li>Prometheus</li><li>Grafana</li><li>GTFS-RT</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="CribMD" aria-hidden="true"></div>
+              <div>
+                <h4>CribMD</h4>
+                <p class="kind">Healthcare</p>
+                <p>Led migration from monolith to cloud-hosted microservices — enabling 10× traffic scale with Kafka, gRPC, MongoDB, and Redis.</p>
+                <ul class="tags"><li>Node.js</li><li>Kafka</li><li>gRPC</li><li>Kubernetes</li><li>MongoDB</li></ul>
+                <a class="more" href="https://www.cribmd.com/" target="_blank" rel="noopener noreferrer">cribmd.com</a>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="DryvAfrica" aria-hidden="true"></div>
+              <div>
+                <h4>DryvAfrica</h4>
+                <p class="kind">Mobility</p>
+                <p>Co-founded a microservice-based bus booking aggregator and metasearch engine — Apollo Federation, GraphQL, Kafka on AWS.</p>
+                <ul class="tags"><li>GraphQL</li><li>Apollo</li><li>Kafka</li><li>AWS</li><li>TypeScript</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="OPTIMUS" aria-hidden="true"></div>
+              <div>
+                <h4>OPTIMUS - A Digital Consultant &amp; Contract Management Platform</h4>
+                <p class="kind">Enterprise</p>
+                <p>Secure digital contract &amp; project management platform deployed for Nigeria's National Information Technology Development Agency (NITDA), digitizing government workflows with configurable routing and real-time monitoring.</p>
+                <ul class="tags"><li>React</li><li>NestJS</li><li>Redis</li><li>Docker</li><li>AWS</li><li>Grafana</li><li>Prometheus</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="CruitParser" aria-hidden="true"></div>
+              <div>
+                <h4>CruitParser — Recruitment Automation Platform</h4>
+                <p class="kind">Enterprise · HR Tech</p>
+                <p>Built an AI-powered application tracking and CV parsing platform that automates high-volume recruitment — extracting multilingual candidate data, applying configurable screening rules, and ranking applicants with weighted scoring across multi-level hiring workflows.</p>
+                <ul class="tags"><li>React</li><li>Node.js</li><li>NestJS</li><li>TypeScript</li><li>Redis</li><li>Docker</li><li>AWS</li><li>AI</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="GreenAnt" aria-hidden="true"></div>
+              <div>
+                <h4>GreenAnt</h4>
+                <p class="kind">Climate</p>
+                <p>NFT marketplace backend for carbon tree tokens, spatial data optimization, and AI integration via FastAPI on GCP.</p>
+                <ul class="tags"><li>FastAPI</li><li>NestJS</li><li>PostgreSQL</li><li>GCP</li><li>Ethereum</li></ul>
+                <a class="more" href="https://www.greenant.ai/" target="_blank" rel="noopener noreferrer">greenant.ai</a>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="Liquidity Hedge" aria-hidden="true"></div>
+              <div>
+                <h4>Liquidity Hedge — Hedging Concentrated Liquidity Positions</h4>
+                <p class="kind">Research · DeFi</p>
+                <p class="meta">DLT2026 Workshop · Pula, Italy</p>
+                <p>Smart-contract protocol enabling concentrated-liquidity providers to hedge position depreciation risk by transferring it to risk-taking counterparties for a fairly priced premium, without relying on external derivatives markets.</p>
+                <ul class="tags"><li>Solidity</li><li>DeFi</li><li>CLMM</li><li>Smart Contracts</li><li>PoC</li></ul>
+              </div>
+            </article>
+            <article class="project">
+              <div class="seal" data-seal="Connetmi" aria-hidden="true"></div>
+              <div>
+                <h4>Connetmi</h4>
+                <p class="kind">E-Commerce</p>
+                <p>E-commerce platform for online retail, connecting buyers and sellers with a seamless digital shopping experience and secure payment processing.</p>
+                <ul class="tags"><li>Node.js</li><li>Express.js</li><li>Docker</li><li>Redis</li><li>Prometheus</li><li>Grafana</li></ul>
+              </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section skills-section" id="skills">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Skills</span>
-          <h2>Core Expertise</h2>
-          <p class="section-subtitle">The domains and disciplines I work across</p>
-        </div>
-        <div class="expertise-grid">
-          <article class="expertise-card">
-            <span class="expertise-num">01</span>
-            <h3>Distributed Systems</h3>
-            <p>Microservices, event-driven architecture, Kafka, and scalable API platforms</p>
+    <section class="research" id="publications">
+      <div class="wrap">
+        <h2>Publications &amp; community work</h2>
+        <div class="research-grid">
+          <article class="pitch">
+            <a href="https://www.youtube.com/playlist?list=PL7_AH7fAav48G1ETIixYqtG_ccrHJeqcI" target="_blank" rel="noopener noreferrer"><picture><source srcset="assets/images/pitch.webp" type="image/webp"><img src="assets/images/pitch.jpg" alt="RYTU Right to Use pitch session at XRPL Commons in Paris" loading="lazy" width="585" height="813"></picture></a>
+            <p class="kind">XRPL Commons, Paris</p>
+            <h3>RYTU — Right to Use Pitch Session</h3>
+            <p>Playlist from the RYTU pitch session presented at XRPL Commons in Paris, covering Right to Use and its work on programmable IP rights.</p>
+            <a class="more" href="https://www.youtube.com/playlist?list=PL7_AH7fAav48G1ETIixYqtG_ccrHJeqcI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
           </article>
-          <article class="expertise-card">
-            <span class="expertise-num">02</span>
-            <h3>Production AI</h3>
-            <p>LLM pipelines, agentic AI, multi-agent systems, and reliable ML deployment</p>
-          </article>
-          <article class="expertise-card">
-            <span class="expertise-num">03</span>
-            <h3>Backend Platforms</h3>
-            <p>Node.js, TypeScript, NestJS, Python, FastAPI, Java, Rust, GraphQL, and gRPC</p>
-          </article>
-          <article class="expertise-card">
-            <span class="expertise-num">04</span>
-            <h3>Cloud Infrastructure</h3>
-            <p>AWS, GCP, Azure, Docker, Kubernetes, and production deployment at scale</p>
-          </article>
-          <article class="expertise-card">
-            <span class="expertise-num">05</span>
-            <h3>Web3 &amp; Blockchain</h3>
-            <p>Solidity, smart contracts, XRPL, DeFi, IPFS, and trust protocols</p>
-          </article>
-          <article class="expertise-card">
-            <span class="expertise-num">06</span>
-            <h3>Data &amp; Research</h3>
-            <p>Real-time streams, data quality governance, Flink, and academic research</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projects">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Portfolio</span>
-          <h2>Featured Work</h2>
-          <p class="section-subtitle">Selected projects and research collaborations across industry, academia, and blockchain</p>
-        </div>
-        <div class="projects-grid">
-          <a href="https://gamevoc.africa/" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-badge">Research</div>
-            <h3>GameVoc Africa</h3>
-            <p>Interactive AI-powered vocational learning platform with gamified missions, micro-credentials, and blockchain-verified certifications.</p>
-            <div class="project-stack"><span>Python</span><span>AI</span><span>Blockchain</span><span>Micro-credentials</span></div>
-            <span class="project-link">gamevoc.africa →</span>
-          </a>
-          <a href="https://www.cribmd.com/" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-badge">Healthcare</div>
-            <h3>CribMD</h3>
-            <p>Led migration from monolith to cloud-hosted microservices — enabling 10× traffic scale with Kafka, gRPC, MongoDB, and Redis.</p>
-            <div class="project-stack"><span>Node.js</span><span>Kafka</span><span>gRPC</span><span>Kubernetes</span><span>MongoDB</span></div>
-            <span class="project-link">cribmd.com →</span>
-          </a>
-          <a href="https://houseafrica.io/" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-badge">PropTech</div>
-            <h3>HouseAfrica</h3>
-            <p>Real estate and property technology platform bringing transparency and digital infrastructure to African housing markets.</p>
-            <div class="project-stack"><span>Node.js</span><span>NestJS</span><span>Rust</span><span>Stellar</span><span>Solidity</span></div>
-            <span class="project-link">houseafrica.io →</span>
-          </a>
-          <article class="project-card project-card-static">
-            <div class="project-badge">PropTech</div>
-            <h3>LandlordsBypass</h3>
-            <p>Built a secure, subscription-based real estate marketplace connecting verified landlords with buyers, renters, and lodgers — with payments, property verification, fraud detection, and role-based admin workflows.</p>
-            <div class="project-stack"><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Prisma</span><span>Redis</span><span>Docker</span><span>Cloud</span></div>
-          </article>
-          <article class="project-card project-card-static">
-            <div class="project-badge">Mobility</div>
-            <h3>DryvAfrica</h3>
-            <p>Co-founded a microservice-based bus booking aggregator and metasearch engine — Apollo Federation, GraphQL, Kafka on AWS.</p>
-            <div class="project-stack"><span>GraphQL</span><span>Apollo</span><span>Kafka</span><span>AWS</span><span>TypeScript</span></div>
-          </article>
-          <a href="https://www.greenant.ai/" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-badge">Climate</div>
-            <h3>GreenAnt</h3>
-            <p>NFT marketplace backend for carbon tree tokens, spatial data optimization, and AI integration via FastAPI on GCP.</p>
-            <div class="project-stack"><span>FastAPI</span><span>NestJS</span><span>PostgreSQL</span><span>GCP</span><span>Ethereum</span></div>
-            <span class="project-link">greenant.ai →</span>
-          </a>
-          <a href="https://righttouse.com/" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-badge">Web3 / IP Rights</div>
-            <h3>RYTU (Right to Use)</h3>
-            <p>Built during the XRPL Commons Aquarium residency in Paris, France — a programmable IP rights layer on XRPL for DeFi and digital asset provenance.</p>
-            <div class="project-stack"><span>XRPL</span><span>DeFi</span><span>Hooks</span><span>Smart Contracts</span><span>IP Rights</span></div>
-            <span class="project-link">righttouse.com →</span>
-          </a>
-          <article class="project-card">
-            <div class="project-badge">Enterprise</div>
-            <h3>OPTIMUS - A Digital Consultant & Contract Management Platform</h3>
-            <p>Secure digital contract & project management platform deployed for Nigeria's National Information Technology Development Agency (NITDA), digitizing government workflows with configurable routing and real-time monitoring.</p>
-            <div class="project-stack"><span>React</span><span>NestJS</span><span>Redis</span><span>Docker</span><span>AWS</span><span>Grafana</span><span>Prometheus</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Enterprise</div>
-            <h3>Project NOVA — NIMASA Enterprise Solutions</h3>
-            <p>Enterprise digital solutions for Nigeria's maritime authority — real-time executive dashboards for budget & KPI monitoring, SLA-driven incident & ticket workflows, and secure role-based archiving with audit trails.</p>
-            <div class="project-stack"><span>Node.js</span><span>NestJS</span><span>React</span><span>Redis</span><span>REST API</span><span>Docker</span><span>Kubernetes</span><span>Cloud</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Enterprise · HR Tech</div>
-            <h3>CruitParser — Recruitment Automation Platform</h3>
-            <p>Built an AI-powered application tracking and CV parsing platform that automates high-volume recruitment — extracting multilingual candidate data, applying configurable screening rules, and ranking applicants with weighted scoring across multi-level hiring workflows.</p>
-            <div class="project-stack"><span>React</span><span>Node.js</span><span>NestJS</span><span>TypeScript</span><span>Redis</span><span>Docker</span><span>AWS</span><span>AI</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Mobility</div>
-            <h3>Smart Mobility Streaming Platform — BusPas</h3>
-            <p>Co-designed and developed a modular, event-driven data platform for real-time smart mobility analytics, integrating transit data ingestion, stream processing, normalization, search, and observability. Built the pipeline around Apache NiFi and Apache Kafka, with Elasticsearch/Kibana for analytics and Prometheus/Grafana for monitoring.</p>
-            <div class="project-stack"><span>Apache NiFi</span><span>Apache Kafka</span><span>Python</span><span>Docker</span><span>Elasticsearch</span><span>Logstash</span><span>Kibana</span><span>Prometheus</span><span>Grafana</span><span>GTFS-RT</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Research · Knowledge Graph</div>
-            <h3>Estonian Economic Development Knowledge Graph</h3>
-            <p class="project-meta">Tallinn University (BFM) · Estonian Ministry of Economic Affairs (MKM)</p>
-            <p>Prototyped the MKM DAO for access control on the Decentralized Knowledge Graph and built the NLP pipeline that structures raw economic media into governed graph entries.</p>
-            <div class="project-stack"><span>DKG</span><span>DAO</span><span>NLP</span><span>Knowledge Graph</span><span>ML</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Research · DeFi</div>
-            <h3>Liquidity Hedge — Hedging Concentrated Liquidity Positions</h3>
-            <p class="project-meta">DLT2026 Workshop · Pula, Italy</p>
-            <p>Smart-contract protocol enabling concentrated-liquidity providers to hedge position depreciation risk by transferring it to risk-taking counterparties for a fairly priced premium, without relying on external derivatives markets.</p>
-            <div class="project-stack"><span>Solidity</span><span>DeFi</span><span>CLMM</span><span>Smart Contracts</span><span>PoC</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Blockchain · E-Certification</div>
-            <h3>E-Cert</h3>
-            <p>Decentralized certification platform with role-based smart contracts for certificate minting, revocation, and cryptographic verification.</p>
-            <div class="project-stack"><span>Solidity</span><span>Node.js</span><span>Web3</span><span>Truffle</span><span>MetaMask</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Blockchain · Identity</div>
-            <h3>MFSSIA</h3>
-            <p>Multi-Factor Self-Sovereign Identity Authentication with oracle attestations, policy-based challenge sets, and DAO-governed trust rules.</p>
-            <div class="project-stack"><span>Node.js</span><span>NestJS</span><span>Solidity</span><span>Chainlink</span><span>DKG</span><span>EigenLayer</span><span>React</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Blockchain · Supply Chain</div>
-            <h3>LogisticsBDT</h3>
-            <p>Blockchain-based product for counterfeit product tracking using NFTs and Logistics Blockchain Digital Twin for tamper-evident product state attestations.</p>
-            <div class="project-stack"><span>Python</span><span>Robonomics</span><span>Polkadot</span><span>web3.js</span><span>IPFS</span><span>NFT</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">E-Commerce</div>
-            <h3>Connetmi</h3>
-            <p>E-commerce platform for online retail, connecting buyers and sellers with a seamless digital shopping experience and secure payment processing.</p>
-            <div class="project-stack"><span>Node.js</span><span>Express.js</span><span>Docker</span><span>Redis</span><span>Prometheus</span><span>Grafana</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section publications-section" id="publications">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Research &amp; Contributions</span>
-          <h2>Publications &amp; community work</h2>
-        </div>
-        <div class="publications-grid">
-          <a href="https://scholar.google.com/citations?user=jzp04ekAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="scholar-card">
-            <div class="scholar-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94L12 6.922l7.162 6.518L24 9.5 12 0z"/></svg>
-            </div>
-            <div>
+          <div class="research-side">
+            <article>
+              <a href="https://issuu.com/xrplcommons/docs/xrpl_community_mag_5_-_defi_expectations?fr=xKAE9_zU1NQ" target="_blank" rel="noopener noreferrer"><picture><source srcset="assets/images/xrpl-magazine-5.webp" type="image/webp"><img src="assets/images/CM5_CONTRIBUTOR_VISUAL_1_TWITTER.png" alt="Aroh Sunday featured in XRPL Commons Magazine Issue 5 — DeFi Expectations" loading="lazy" width="1280" height="720"></picture></a>
+              <p class="kind">XRPL Commons</p>
+              <h3>Community Magazine — Issue 5</h3>
+              <p>Featured contributor in <em>DeFi Expectations</em></p>
+              <p>Documenting innovations from the XRPL Commons Aquarium Program in Paris — including <a href="https://righttouse.com/" target="_blank" rel="noopener noreferrer">RYTU (Right to Use)</a>, programmable IP rights, and DeFi on XRPL.</p>
+              <a class="more" href="https://issuu.com/xrplcommons/docs/xrpl_community_mag_5_-_defi_expectations?fr=xKAE9_zU1NQ" target="_blank" rel="noopener noreferrer">Read the magazine</a>
+            </article>
+            <article class="scholar">
               <h3>Google Scholar Profile</h3>
               <p>Research publications in software engineering, AI systems, and distributed computing.</p>
-              <span class="project-link">View citations →</span>
-            </div>
-          </a>
-          <article class="magazine-card">
-            <a href="https://issuu.com/xrplcommons/docs/xrpl_community_mag_5_-_defi_expectations?fr=xKAE9_zU1NQ" target="_blank" rel="noopener noreferrer" class="magazine-visual-link">
-              <div class="magazine-visual-wrap">
-                <img src="assets/images/CM5_CONTRIBUTOR_VISUAL_1_TWITTER.png" alt="Aroh Sunday featured in XRPL Commons Magazine Issue 5 — DeFi Expectations" class="magazine-visual" loading="lazy" width="280" height="220">
-                <div class="magazine-overlay" aria-hidden="true">
-                  <span class="magazine-overlay-text">Read magazine →</span>
-                </div>
-              </div>
-            </a>
-            <div class="magazine-info">
-              <span class="project-badge">XRPL Commons</span>
-              <h3>Community Magazine — Issue 5</h3>
-              <p class="magazine-lead">Featured contributor in <em>DeFi Expectations</em></p>
-              <p class="magazine-desc">Documenting innovations from the XRPL Commons Aquarium Program in Paris — including <a href="https://righttouse.com/" target="_blank" rel="noopener noreferrer">RYTU (Right to Use)</a>, programmable IP rights, and DeFi on XRPL.</p>
-              <a href="https://issuu.com/xrplcommons/docs/xrpl_community_mag_5_-_defi_expectations?fr=xKAE9_zU1NQ" target="_blank" rel="noopener noreferrer" class="project-link">Read the magazine →</a>
-            </div>
-          </article>
-          <article class="video-card">
-            <a href="https://www.youtube.com/playlist?list=PL7_AH7fAav48G1ETIixYqtG_ccrHJeqcI" target="_blank" rel="noopener noreferrer" class="video-visual-link">
-              <div class="video-visual-wrap">
-                <img src="assets/images/pitch.jpg" alt="RYTU Right to Use pitch session at XRPL Commons in Paris" class="video-visual" loading="lazy">
-                <div class="video-overlay" aria-hidden="true">
-                  <span class="video-overlay-icon">▶</span>
-                  <span class="video-overlay-text">Watch pitch session</span>
-                </div>
-              </div>
-            </a>
-            <div class="video-info">
-              <span class="project-badge">XRPL Commons, Paris</span>
-              <h3>RYTU — Right to Use Pitch Session</h3>
-              <p>Playlist from the RYTU pitch session presented at XRPL Commons in Paris, covering Right to Use and its work on programmable IP rights.</p>
-              <a href="https://www.youtube.com/playlist?list=PL7_AH7fAav48G1ETIixYqtG_ccrHJeqcI" target="_blank" rel="noopener noreferrer" class="project-link">Watch on YouTube →</a>
-            </div>
-          </article>
+              <a class="more" href="https://scholar.google.com/citations?user=jzp04ekAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">View citations</a>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section experience-section" id="experience">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Career</span>
-          <h2>Professional experience</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Jan 2026 — Present</span>
-                <span class="timeline-location">Montreal, QC</span>
-              </div>
-              <h3>Mitacs Accelerate Research Intern</h3>
-              <p class="timeline-company">BusPas Inc.</p>
-              <p>Building MAS-DQA: a multi-agent framework for verifiable data quality governance in real-time mobility streams.</p>
-              <ul class="timeline-highlights">
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <h2>Professional experience</h2>
+        <p class="sub">Four lines of work, from circuit boards in Nsukka to live bus data in Montréal. <span class="map-note">Pick a stop to read about it.</span></p>
+        <nav class="map-scroll" aria-label="Career route map">
+        <ul class="map">
+          <li class="line teaching" style="grid-column:2 / 6;grid-row:1" aria-hidden="true"></li>
+          <li class="line trust" style="grid-column:7 / 11;grid-row:2" aria-hidden="true"></li>
+          <li class="line systems" style="grid-column:1 / 12;grid-row:3" aria-hidden="true"></li>
+          <li class="line ai" style="grid-column:9 / 12;grid-row:4" aria-hidden="true"></li>
+          <li class="name teaching" style="grid-column:1;grid-row:1">Teaching</li>
+          <li class="name trust" style="grid-column:5 / 7;grid-row:2">Trust and blockchain</li>
+          <li class="name systems" style="grid-column:2;grid-row:3">Systems</li>
+          <li class="name ai" style="grid-column:7 / 9;grid-row:4">AI and research</li>
+          <li style="grid-column:1;grid-row:3" class=""><a href="#uc-networks"><b>UC Networks</b><span>Nsukka, 2011</span></a></li>
+          <li style="grid-column:2;grid-row:1" class=""><a href="#jit"><b>JIT Solution</b><span>Ado-Ekiti, 2013</span></a></li>
+          <li style="grid-column:3;grid-row:3" class=""><a href="#telnet"><b>Telnet</b><span>Lagos, 2014</span></a></li>
+          <li style="grid-column:4;grid-row:3" class=""><a href="#dynamic-flakes"><b>Dynamic Flakes</b><span>Lagos, 2015</span></a></li>
+          <li style="grid-column:5;grid-row:1" class=""><a href="#careerfoundry"><b>CareerFoundry</b><span>Berlin, 2021</span></a></li>
+          <li style="grid-column:6;grid-row:3" class=""><a href="#cribmd"><b>CribMD</b><span>United States, 2021</span></a></li>
+          <li style="grid-column:7;grid-row:2" class=""><a href="#dymaxion"><b>Dymaxion</b><span>Estonia, 2022</span></a></li>
+          <li style="grid-column:8;grid-row:3" class=""><a href="#dryvafrica"><b>DryvAfrica</b><span>Lagos, 2022</span></a></li>
+          <li style="grid-column:9;grid-row:2 / 5" class="hub three"><a href="#greenant"><b>GreenAnt</b><span>Netherlands, 2023</span></a></li>
+          <li style="grid-column:10;grid-row:2" class=""><a href="#xrpl-commons"><b>XRPL Commons</b><span>Paris, 2024</span></a></li>
+          <li style="grid-column:11;grid-row:3 / 5" class="hub two"><a href="#buspas"><b>BusPas</b><span>Montréal, now</span></a></li>
+        </ul>
+        </nav>
+        <button type="button" class="toggle-jobs" id="toggleJobs" aria-expanded="true" hidden>Close all details</button>
+        <div class="jobs">
+          <details class="job" id="buspas" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="systems"></i><i class="ai"></i></span>
+              <span class="when">Jan 2026 — Present<br>Montreal, QC</span>
+              <span class="who"><h3>Mitacs Accelerate Research Intern</h3><span class="company">BusPas Inc.</span><span class="desc">Building MAS-DQA: a multi-agent framework for verifiable data quality governance in real-time mobility streams.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Engineered MAS-DQA multi-agent framework for verifiable data quality governance across real-time mobility streams, achieving 85% reduction in downstream data errors.</li>
                 <li>Implemented adaptive statistical profiling module that dynamically tunes quality thresholds, improving anomaly detection precision by 40% over static rules.</li>
                 <li>Designed LLM-based semantic validation layer for GTFS-RT transit feeds, reducing semantic inconsistencies by 60% compared to schema-only validation.</li>
                 <li>Developed trust-aware conflict resolution protocol that automatically reconciles discrepant data sources, cutting manual intervention by 90%.</li>
                 <li>Built real-time processing pipeline on Apache Kafka + Flink ingesting 10K+ events/sec from transit agencies with &lt;2s end-to-end latency.</li>
               </ul>
-              <div class="tech-tags"><span>Python</span><span>Kafka</span><span>Flink</span><span>LLMs</span></div>
+              <ul class="tags"><li>Python</li><li>Kafka</li><li>Flink</li><li>LLMs</li></ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Jul 2022 — Dec 2025</span>
-                <span class="timeline-location">Lagos, Nigeria</span>
-              </div>
-              <h3>CTO / Co-founder</h3>
-              <p class="timeline-company">DryvAfrica</p>
-              <p>Co-founded and engineered a microservice-based bus booking aggregator platform and metasearch engine.</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="dryvafrica" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="systems"></i></span>
+              <span class="when">Jul 2022 — Dec 2025<br>Lagos, Nigeria</span>
+              <span class="who"><h3>CTO / Co-founder</h3><span class="company">DryvAfrica</span><span class="desc">Co-founded and engineered a microservice-based bus booking aggregator platform and metasearch engine.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Co-founded and led engineering of Apollo Federation federated GraphQL metasearch engine aggregating 20+ bus operators, cutting user booking friction by 65%.</li>
                 <li>Built Kafka-driven event pipeline for real-time inventory sync across providers, reducing overbooking incidents by 80%.</li>
-                <li>Implemented Redis-backed caching layer serving 10K+ daily searches with <50ms response times, improving search throughput by 3X.</li>
+                <li>Implemented Redis-backed caching layer serving 10K+ daily searches with &lt;50ms response times, improving search throughput by 3X.</li>
                 <li>Deployed production platform on AWS with Docker and Kubernetes, scaling to 500+ concurrent users with 99.9% uptime.</li>
                 <li>Orchestrated multi-operator onboarding workflow and partner API integrations, growing provider coverage by 40% in the first year.</li>
               </ul>
-              <div class="tech-tags"><span>Node.js</span><span>TypeScript</span><span>Apollo Federation</span><span>GraphQL</span><span>Redis</span><span>AWS</span><span>Kafka</span></div>
+              <ul class="tags"><li>Node.js</li><li>TypeScript</li><li>Apollo Federation</li><li>GraphQL</li><li>Redis</li><li>AWS</li><li>Kafka</li></ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Feb 2022 — Dec 2025</span>
-                <span class="timeline-location">Estonia</span>
-              </div>
-              <h3>Senior Software Engineer — Blockchain</h3>
-              <p class="timeline-company">Dymaxion OÜ</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="dymaxion" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="trust"></i></span>
+              <span class="when">Feb 2022 — Dec 2025<br>Estonia</span>
+              <span class="who"><h3>Senior Software Engineer — Blockchain</h3><span class="company">Dymaxion OÜ</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Increased trust in digital certifications by 95% by designing and deploying smart contracts for E-Cert using Solidity, Node.js, Truffle, Metamask, and Web3.</li>
                 <li>Achieved 90% identity verification accuracy by co-designing and implementing a Multi-Factor Self-Sovereign Identity Authentication Protocol with Node.js, NestJS, iExec, Solidity, Polygon, DKG, and React.</li>
                 <li>Reduced fake product identification and tracking issues by 70% by building a Logistics Blockchain Digital Twin with Python, Robonomics blockchain, Polkadot, web3.js, and IPFS.</li>
                 <li>Increased MFSSIA platform security by 35% by integrating EigenLayer staking and slashing mechanisms.</li>
                 <li>Reduced potential attack vectors by 40% through decentralized authentication and slashing improvements.</li>
               </ul>
-              <div class="tech-tags"><span>Solidity</span><span>Node.js</span><span>NestJS</span><span>Python</span><span>Polygon</span><span>EigenLayer</span><span>IPFS</span><span>Web3.js</span></div>
+              <ul class="tags"><li>Solidity</li><li>Node.js</li><li>NestJS</li><li>Python</li><li>Polygon</li><li>EigenLayer</li><li>IPFS</li><li>Web3.js</li></ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Sep 2024 — Dec 2024</span>
-                <span class="timeline-location">Paris, France</span>
-              </div>
-              <h3>XRPL Commons Aquarium Program — DeFi</h3>
-              <p class="timeline-company">XRPL Commons</p>
-              <p>Selected for DeFi innovations on XRPL at the Aquarium residency in Paris, France — tokens, liquidity pools, hooks, and co-architecting <a href="https://righttouse.com/">RYTU (Right to Use)</a>, a programmable IP rights layer.</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="xrpl-commons" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="trust"></i></span>
+              <span class="when">Sep 2024 — Dec 2024<br>Paris, France</span>
+              <span class="who"><h3>XRPL Commons Aquarium Program — DeFi</h3><span class="company">XRPL Commons</span><span class="desc">Selected for DeFi innovations on XRPL at the Aquarium residency in Paris, France — tokens, liquidity pools, hooks, and co-architecting <a href="https://righttouse.com/">RYTU (Right to Use)</a>, a programmable IP rights layer.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Co-architected RYTU (Right to Use), a programmable IP rights layer on XRPL that enables on-chain licensing and revenue sharing for digital assets, deployed to mainnet with 12+ partner integrations.</li>
                 <li>Designed and implemented 3 custom Hooks for automated liquidity management on XRPL, reducing manual position rebalancing by 95% for concentrated liquidity providers.</li>
                 <li>Built tokenization framework for IP-backed assets with on-chain provenance verification, cutting licensing dispute resolution time from weeks to minutes.</li>
                 <li>Published DeFi Expectations research in XRPL Commons Magazine Issue 5, documenting CLMM hedging strategies and risk-transfer protocols for concentrated liquidity positions.</li>
               </ul>
-              <div class="tech-tags"><span>XRPL</span><span>DeFi</span><span>Hooks</span><span>Smart Contracts</span><span>RYTU</span></div>
+              <ul class="tags"><li>XRPL</li><li>DeFi</li><li>Hooks</li><li>Smart Contracts</li><li>RYTU</li></ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Feb 2023 — Mar 2024</span>
-                <span class="timeline-location">Netherlands</span>
-              </div>
-              <h3>Senior Backend Developer</h3>
-              <p class="timeline-company">GreenAnt</p>
-              <p>NFT marketplace backend for carbon trees, spatial data optimization, and AI model integration.</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="greenant" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="trust"></i><i class="systems"></i><i class="ai"></i></span>
+              <span class="when">Feb 2023 — Mar 2024<br>Netherlands</span>
+              <span class="who"><h3>Senior Backend Developer</h3><span class="company">GreenAnt</span><span class="desc">NFT marketplace backend for carbon trees, spatial data optimization, and AI model integration.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Developed the NFT marketplace backend API for carbon trees owned by farmers, allowing users to view, buy, and list tokens.</li>
                 <li>Designed comprehensive Swagger-based API documentation, increasing ease of endpoint integration by 80%.</li>
                 <li>Developed an optimized spatial data persistence and retrieval model, reducing data storage and management costs by 70%.</li>
                 <li>Integrated an AI model with FastAPI, elevating AI-driven capabilities by 60%.</li>
               </ul>
-              <div class="tech-tags"><span>FastAPI</span><span>NestJS</span><span>Node.js</span><span>TypeScript</span><span>PostgreSQL</span><span>GCP</span><span>Ethereum</span></div>
+              <ul class="tags"><li>FastAPI</li><li>NestJS</li><li>Node.js</li><li>TypeScript</li><li>PostgreSQL</li><li>GCP</li><li>Ethereum</li></ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Oct 2021 — May 2022</span>
-                <span class="timeline-location">United States</span>
-              </div>
-              <h3>Microservice Developer</h3>
-              <p class="timeline-company">CribMD</p>
-              <p>Led monolith-to-microservices migration enabling 10× traffic scale with Kafka and gRPC.</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="cribmd" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="systems"></i></span>
+              <span class="when">Oct 2021 — May 2022<br>United States</span>
+              <span class="who"><h3>Microservice Developer</h3><span class="company">CribMD</span><span class="desc">Led monolith-to-microservices migration enabling 10× traffic scale with Kafka and gRPC.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Led migration from legacy monolithic application into cloud-hosted microservices, enabling seamless scalability for a 10X increase in traffic.</li>
                 <li>Integrated Kafka for real-time data processing, enhancing system responsiveness by 60%.</li>
                 <li>Implemented gRPC for inter-service communication, reducing latency by 50%.</li>
                 <li>Optimized database performance by migrating to MongoDB and Redis, resulting in a 70% reduction in query times.</li>
               </ul>
-              <div class="tech-tags"><span>JavaScript</span><span>Docker</span><span>Kubernetes</span><span>Kafka</span><span>gRPC</span><span>MongoDB</span><span>Redis</span></div>
+              <ul class="tags"><li>JavaScript</li><li>Docker</li><li>Kubernetes</li><li>Kafka</li><li>gRPC</li><li>MongoDB</li><li>Redis</li></ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Jun 2015 — Mar 2021</span>
-                <span class="timeline-location">Lagos, Nigeria</span>
-              </div>
-              <h3>Co-Founder | Lead Backend Engineer</h3>
-              <p class="timeline-company">Dynamic Flakes Limited</p>
-              <p>Led team of 3 engineers; Elasticsearch faceted search, e-commerce platform, legacy migration.</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="dynamic-flakes" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="systems"></i></span>
+              <span class="when">Jun 2015 — Mar 2021<br>Lagos, Nigeria</span>
+              <span class="who"><h3>Co-Founder | Lead Backend Engineer</h3><span class="company">Dynamic Flakes Limited</span><span class="desc">Led team of 3 engineers; Elasticsearch faceted search, e-commerce platform, legacy migration.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Implemented a faceted search query with Elasticsearch cutting product query time by 70%.</li>
                 <li>Developed critical components for the Connetmi e-commerce platform, contributing to a 25% increase in sales.</li>
                 <li>Led a team of 3 engineers using MEAN stack.</li>
                 <li>Migrated legacy system to modern tech stack, reducing maintenance costs by 20%.</li>
                 <li>Proposed algorithm approach for best-selling/trending products without ML tools, reducing costs by 40%.</li>
               </ul>
-              <div class="tech-tags"><span>Elasticsearch</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Angular</span></div>
+              <ul class="tags"><li>Elasticsearch</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Angular</li></ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Feb 2021 — Dec 2025</span>
-                <span class="timeline-location">Berlin, Germany (Remote)</span>
-              </div>
-              <h3>Full-Stack Immersion Bootcamp Mentor</h3>
-              <p class="timeline-company">CareerFoundry</p>
-              <p>Mentored aspiring developers through intensive full-stack bootcamp curriculum with career coaching and technical pair programming.</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="careerfoundry" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="teaching"></i></span>
+              <span class="when">Feb 2021 — Dec 2025<br>Berlin, Germany (Remote)</span>
+              <span class="who"><h3>Full-Stack Immersion Bootcamp Mentor</h3><span class="company">CareerFoundry</span><span class="desc">Mentored aspiring developers through intensive full-stack bootcamp curriculum with career coaching and technical pair programming.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Accomplished a 75% increase in job placement rate by providing career coaching and job search support to 10+ engineers.</li>
                 <li>Enhanced student performance by 80% by conducting pair programming sessions and applying real-life programming use cases.</li>
                 <li>Raised student satisfaction by 90% by providing personalized mentoring and career guidance.</li>
               </ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Dec 2014 — Feb 2015</span>
-                <span class="timeline-location">Victoria Island, Lagos State</span>
-              </div>
-              <h3>Junior Backend Developer</h3>
-              <p class="timeline-company">Telnet Nigeria Limited</p>
-              <p>Early-career backend development contributing to enterprise systems using JavaEE, Spring MVC, and MSSQL.</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="telnet" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="systems"></i></span>
+              <span class="when">Dec 2014 — Feb 2015<br>Victoria Island, Lagos State</span>
+              <span class="who"><h3>Junior Backend Developer</h3><span class="company">Telnet Nigeria Limited</span><span class="desc">Early-career backend development contributing to enterprise systems using JavaEE, Spring MVC, and MSSQL.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Developed RESTful API endpoints using Spring MVC and JavaEE serving 5K+ daily requests for internal enterprise tools.</li>
                 <li>Implemented Hibernate ORM data access layer reducing database query code by 40% across 3 microservices.</li>
                 <li>Maintained CI/CD deployment pipeline with Tomcat and Maven, ensuring zero-downtime releases for production systems.</li>
                 <li>Collaborated with senior engineers to build responsive Thymeleaf front-end views integrated with MSSQL data sources.</li>
               </ul>
-              <div class="tech-tags"><span>Core Java</span><span>JavaEE</span><span>Tomcat</span><span>Hibernate</span><span>Maven</span><span>Thymeleaf</span><span>Spring MVC</span><span>C#</span><span>MSSQL</span></div>
+              <ul class="tags"><li>Core Java</li><li>JavaEE</li><li>Tomcat</li><li>Hibernate</li><li>Maven</li><li>Thymeleaf</li><li>Spring MVC</li><li>C#</li><li>MSSQL</li></ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Aug 2013 — Feb 2014</span>
-                <span class="timeline-location">Ado-Ekiti, Ekiti State</span>
-              </div>
-              <h3>Java Instructor (Contract)</h3>
-              <p class="timeline-company">JIT Solution Company</p>
-              <p>Delivered Java fundamentals and enterprise application development curriculum to trainees across multiple cohorts.</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="jit" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="teaching"></i></span>
+              <span class="when">Aug 2013 — Feb 2014<br>Ado-Ekiti, Ekiti State</span>
+              <span class="who"><h3>Java Instructor (Contract)</h3><span class="company">JIT Solution Company</span><span class="desc">Delivered Java fundamentals and enterprise application development curriculum to trainees across multiple cohorts.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Delivered Java fundamentals and enterprise application development curriculum to 15+ trainees, with 90% passing practical assessment exams.</li>
                 <li>Designed hands-on lab exercises for JDBC, JPA/Hibernate, and Spring Boot, improving trainee competency scores by 55% over 6-week cohort.</li>
                 <li>Built 3 production-grade Java mini-projects (CRUD REST API, MySQL-backed e-commerce catalog, MSSQL reporting dashboard) as teaching exemplars.</li>
                 <li>Provided one-on-one code review and mentorship support, reducing average time-to-peer-review from 3 days to 24 hours.</li>
                 <li>Authorized course completion certificates for participants across 3 training cohorts totaling 45+ learners.</li>
               </ul>
-              <div class="tech-tags"><span>Java</span><span>MySQL</span><span>MSSQL</span></div>
+              <ul class="tags"><li>Java</li><li>MySQL</li><li>MSSQL</li></ul>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-date">Jul 2011 — Dec 2011</span>
-                <span class="timeline-location">Nsukka, Enugu State</span>
-              </div>
-              <h3>Computer Analyst and Circuit Designer (SIWES)</h3>
-              <p class="timeline-company">UC Networks</p>
-              <p>Industrial placement designing digital circuit boards and analyzing network topology for campus infrastructure.</p>
-              <ul class="timeline-highlights">
+          </details>
+          <details class="job" id="uc-networks" open>
+            <summary>
+              <span class="lines" aria-hidden="true"><i class="systems"></i></span>
+              <span class="when">Jul 2011 — Dec 2011<br>Nsukka, Enugu State</span>
+              <span class="who"><h3>Computer Analyst and Circuit Designer (SIWES)</h3><span class="company">UC Networks</span><span class="desc">Industrial placement designing digital circuit boards and analyzing network topology for campus infrastructure.</span></span>
+            </summary>
+            <div class="job-body">
+              <ul>
                 <li>Designed and prototyped 4 digital circuit boards for industrial control systems, reducing hardware failure rate by 60% across test deployments.</li>
                 <li>Analyzed network topology and recommended LAN restructuring that improved campus connectivity uptime by 45% during peak hours.</li>
                 <li>Documented circuit schematics and troubleshooting procedures for 3 legacy systems, cutting average fault diagnosis time by 50%.</li>
                 <li>Collaborated with 5-member engineering team on embedded systems integration for real-time monitoring applications.</li>
               </ul>
-              <div class="tech-tags"><span>Circuit Design</span><span>Network Analysis</span><span>Embedded Systems</span></div>
+              <ul class="tags"><li>Circuit Design</li><li>Network Analysis</li><li>Embedded Systems</li></ul>
             </div>
-          </article>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="section stack-section" id="stack">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Tools</span>
-          <h2>Tech Stack</h2>
-          <p class="section-subtitle">Technologies and tools I work with regularly</p>
-        </div>
-
-        <div class="marquee-wrap" aria-hidden="true">
-          <div class="marquee-track">
-            <span>TypeScript</span><span>Node.js</span><span>NestJS</span><span>Python</span><span>FastAPI</span><span>GraphQL</span><span>gRPC</span><span>Kafka</span><span>Docker</span><span>Kubernetes</span><span>AWS</span><span>GCP</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Solidity</span><span>Rust</span><span>XRPL</span><span>LLMs</span><span>Terraform</span>
-            <span>TypeScript</span><span>Node.js</span><span>NestJS</span><span>Python</span><span>FastAPI</span><span>GraphQL</span><span>gRPC</span><span>Kafka</span><span>Docker</span><span>Kubernetes</span><span>AWS</span><span>GCP</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Solidity</span><span>Rust</span><span>XRPL</span><span>LLMs</span><span>Terraform</span>
-          </div>
-        </div>
-
-        <div class="stack-categories">
-          <div class="stack-category">
-            <h3>Languages</h3>
-            <div class="skill-tags"><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>Solidity</span><span>Rust</span><span>Java</span></div>
-          </div>
-          <div class="stack-category">
-            <h3>Backend &amp; Frameworks</h3>
-            <div class="skill-tags"><span>Node.js</span><span>NestJS</span><span>FastAPI</span><span>Express</span><span>GraphQL</span><span>gRPC</span></div>
-          </div>
-          <div class="stack-category">
-            <h3>Data &amp; Messaging</h3>
-            <div class="skill-tags"><span>Kafka</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Flink</span><span>Elasticsearch</span></div>
-          </div>
-          <div class="stack-category">
-            <h3>Cloud &amp; DevOps</h3>
-            <div class="skill-tags"><span>AWS</span><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span></div>
-          </div>
-          <div class="stack-category">
-            <h3>AI &amp; ML</h3>
-            <div class="skill-tags"><span>LLMs</span><span>Agentic AI</span><span>Multi-agent Systems</span><span>RAG</span><span>Software AI</span></div>
-          </div>
-          <div class="stack-category">
-            <h3>Web3 &amp; Blockchain</h3>
-            <div class="skill-tags"><span>Solidity</span><span>XRPL</span><span>DeFi</span><span>IPFS</span><span>Polygon</span><span>Web3.js</span></div>
-          </div>
-        </div>
+    <section id="stack">
+      <div class="wrap">
+        <h2>Tech Stack</h2>
+        <p class="sub">Technologies and tools I work with regularly</p>
+        <dl class="stack">
+          <div><dt>Languages</dt><dd><ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>Solidity</li><li>Rust</li><li>Java</li></ul></dd></div>
+          <div><dt>Backend &amp; Frameworks</dt><dd><ul class="tags"><li>Node.js</li><li>NestJS</li><li>FastAPI</li><li>Express</li><li>GraphQL</li><li>gRPC</li></ul></dd></div>
+          <div><dt>Data &amp; Messaging</dt><dd><ul class="tags"><li>Kafka</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>Flink</li><li>Elasticsearch</li></ul></dd></div>
+          <div><dt>Cloud &amp; DevOps</dt><dd><ul class="tags"><li>AWS</li><li>GCP</li><li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>CI/CD</li></ul></dd></div>
+          <div><dt>AI &amp; ML</dt><dd><ul class="tags"><li>LLMs</li><li>Agentic AI</li><li>Multi-agent Systems</li><li>RAG</li><li>Software AI</li></ul></dd></div>
+          <div><dt>Web3 &amp; Blockchain</dt><dd><ul class="tags"><li>Solidity</li><li>XRPL</li><li>DeFi</li><li>IPFS</li><li>Polygon</li><li>Web3.js</li></ul></dd></div>
+        </dl>
       </div>
     </section>
 
-    <section class="section education-section" id="education">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Education &amp; Recognition</span>
-          <h2>Academic background &amp; credentials</h2>
+    <section class="education" id="education">
+      <div class="wrap">
+        <h2>Academic background &amp; credentials</h2>
+        <div class="degrees">
+          <article><p class="year">2026 — 2028</p><h3>Master's — Computer Engineering (Software Engineering)</h3><p>Polytechnique Montréal</p><p class="note"><a href="https://se4ai.org/" target="_blank" rel="noopener noreferrer">SE4AI CREATE</a> Graduate Fellow (NSERC-funded), Engineering AI-based Software Systems</p></article>
+          <article><p class="year">2007 — 2012</p><h3>Engineer's Degree — Electronic Engineering</h3><p>University of Nigeria, Nsukka</p></article>
+          <article><p class="year">2015</p><h3>Training — Instrumentation and Control System</h3><p>High Tech IT and Engineering</p></article>
+          <article><p class="year">2001 — 2007</p><h3>High School Diploma</h3><p>Saint Teresa's College, Nsukka</p></article>
         </div>
-        <div class="education-grid">
-          <article class="education-card">
-            <h3>Master's — Computer Engineering (Software Engineering)</h3>
-            <p class="education-institution">Polytechnique Montréal</p>
-            <p class="education-date">2026 — 2028</p>
-            <p class="education-note"><a href="https://se4ai.org/" target="_blank" rel="noopener noreferrer">SE4AI CREATE</a> Graduate Fellow (NSERC-funded), Engineering AI-based Software Systems</p>
-          </article>
-          <article class="education-card">
-            <h3>Engineer's Degree — Electronic Engineering</h3>
-            <p class="education-institution">University of Nigeria, Nsukka</p>
-            <p class="education-date">2007 — 2012</p>
-          </article>
-          <article class="education-card">
-            <h3>Training — Instrumentation and Control System</h3>
-            <p class="education-institution">High Tech IT and Engineering</p>
-            <p class="education-date">2015</p>
-          </article>
-          <article class="education-card">
-            <h3>High School Diploma</h3>
-            <p class="education-institution">Saint Teresa's College, Nsukka</p>
-            <p class="education-date">2001 — 2007</p>
-          </article>
+        <h3 class="block-title">Awards</h3>
+        <div class="awards">
+          <article><h4>Assistant Director of Technical (Java Instructor and Team Member)</h4><p class="meta">I.C.T Community Development Services · Feb 2013</p><p>In recognition of commitment and selfless service towards educational, moral, and social uplift of I.C.T CDS Group and N.Y.S.C at large throughout one year of national service in Ekiti State.</p></article>
+          <article><h4>Academic Excellence Award</h4><p class="meta">NsukkaUSA Inc · Dec 2012</p><p>In recognition of outstanding academic achievement.</p></article>
         </div>
-
-        <div class="credentials-block">
-          <h3 class="credentials-subheading">Awards</h3>
-          <div class="awards-grid">
-            <article class="award-card">
-              <div class="award-icon" aria-hidden="true">🏆</div>
-              <div>
-                <h4>Assistant Director of Technical (Java Instructor and Team Member)</h4>
-                <p class="award-meta">I.C.T Community Development Services · Feb 2013</p>
-                <p class="award-description">In recognition of commitment and selfless service towards educational, moral, and social uplift of I.C.T CDS Group and N.Y.S.C at large throughout one year of national service in Ekiti State.</p>
-              </div>
-            </article>
-            <article class="award-card">
-              <div class="award-icon" aria-hidden="true">🎓</div>
-              <div>
-                <h4>Academic Excellence Award</h4>
-                <p class="award-meta">NsukkaUSA Inc · Dec 2012</p>
-                <p class="award-description">In recognition of outstanding academic achievement.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="credentials-block">
-          <h3 class="credentials-subheading">Certifications</h3>
-          <div class="cert-grid" id="certGrid">
-            <span class="cert-badge cert-pop">Diploma in Computer Engineering</span>
-            <span class="cert-badge cert-pop">Project Management — Primavera P6 and MS Project</span>
-            <span class="cert-badge cert-pop">MongoDB M103: Basic Cluster Administration</span>
-            <span class="cert-badge cert-pop">API Security Architect</span>
-            <span class="cert-badge cert-pop">AWS Lambda Foundation</span>
-            <span class="cert-badge cert-pop">Lab — Terraform for Beginners</span>
-            <span class="cert-badge cert-pop">AWS Knowledge: Serverless</span>
-            <span class="cert-badge cert-pop">Expert Solidity Bootcamp</span>
-            <span class="cert-badge cert-pop">Senior Engineer to Lead — Maven</span>
-            <span class="cert-badge cert-pop">Blockchain Masterclass</span>
-            <span class="cert-badge cert-pop">GitHub Profile Ownership Verified (Top 0.83%)</span>
-            <span class="cert-badge cert-pop">Intro to Machine Learning</span>
-            <span class="cert-badge cert-pop">Problem Solver</span>
-          </div>
-        </div>
+        <h3 class="block-title">Certifications</h3>
+        <ul class="certs">
+          <li>Diploma in Computer Engineering</li>
+          <li>Project Management — Primavera P6 and MS Project</li>
+          <li>MongoDB M103: Basic Cluster Administration</li>
+          <li>API Security Architect</li>
+          <li>AWS Lambda Foundation</li>
+          <li>Lab — Terraform for Beginners</li>
+          <li>AWS Knowledge: Serverless</li>
+          <li>Expert Solidity Bootcamp</li>
+          <li>Senior Engineer to Lead — Maven</li>
+          <li>Blockchain Masterclass</li>
+          <li>GitHub Profile Ownership Verified (Top 0.83%)</li>
+          <li>Intro to Machine Learning</li>
+          <li>Problem Solver</li>
+        </ul>
       </div>
     </section>
 
-    <section class="section contact-section" id="contact">
-      <div class="container contact-reveal">
-        <p class="availability-pill"><span class="avail-dot"></span>Available for opportunities</p>
-        <div class="contact-card">
-          <h2 class="contact-title">Let's architect something together</h2>
-          <p class="contact-desc">Looking for a senior backend engineer or want to discuss distributed systems, production AI, or blockchain? I'd love to connect.</p>
-          <div class="contact-links">
-            <a href="mailto:asmelitus@gmail.com" class="contact-link">
-              <span class="contact-link-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </span>
-              <span class="contact-link-label">asmelitus@gmail.com</span>
-            </a>
-            <a href="https://www.linkedin.com/in/arohsunday" target="_blank" rel="noopener noreferrer" class="contact-link">
-              <span class="contact-link-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              </span>
-              <span class="contact-link-label">LinkedIn</span>
-            </a>
-            <a href="https://github.com/melitus" target="_blank" rel="noopener noreferrer" class="contact-link">
-              <span class="contact-link-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-              </span>
-              <span class="contact-link-label">GitHub</span>
-            </a>
-            <a href="https://scholar.google.com/citations?user=jzp04ekAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="contact-link">
-              <span class="contact-link-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94L12 6.922l7.162 6.518L24 9.5 12 0z"/></svg>
-              </span>
-              <span class="contact-link-label">Google Scholar</span>
-            </a>
-          </div>
-        </div>
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="available">Available for opportunities</p>
+        <h2>Let's architect something together</h2>
+        <p>Looking for a senior backend engineer or want to discuss distributed systems, production AI, or blockchain? I'd love to connect.</p>
+        <a class="btn mail" href="mailto:asmelitus@gmail.com">asmelitus@gmail.com</a>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/arohsunday" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/melitus" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?user=jzp04ekAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Aroh Sunday. Built with intent.</p>
-    </div>
+    <div class="wrap"><p>&copy; 2026 Aroh Sunday. Built with intent.</p></div>
   </footer>
 
+  <script src="js/seal.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
