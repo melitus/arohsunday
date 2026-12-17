@@ -1,4 +1,4 @@
-# Aroh Sunday — Personal Website
+# Aroh Sunday – Personal Website
 
 Intent-driven personal portfolio site for [Aroh Sunday](https://github.com/melitus), hosted on GitHub Pages.
 
@@ -10,7 +10,7 @@ Intent-driven personal portfolio site for [Aroh Sunday](https://github.com/melit
 2. Go to **Settings → Pages** in the repository.
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
 4. Select branch **`main`** and folder **`/ (root)`**.
-5. Save — your site will be live at `https://melitus.github.io/arohsunday/` within a few minutes.
+5. Save – your site will be live at `https://melitus.github.io/arohsunday/` within a few minutes.
 6. Enable **Enforce HTTPS** under Pages settings.
 
 ## SEO & Google Search Console
@@ -25,11 +25,11 @@ After deploying, register the site with Google:
 
 **Also link this site from your profiles** (critical for name searches):
 
-- [LinkedIn](https://www.linkedin.com/in/arohsunday) — Website field in Contact & About
-- [GitHub](https://github.com/melitus) — Profile URL / bio
-- [Google Scholar](https://scholar.google.com/citations?user=jzp04ekAAAAJ) — Homepage if available
+- [LinkedIn](https://www.linkedin.com/in/arohsunday) – Website field in Contact & About
+- [GitHub](https://github.com/melitus) – Profile URL / bio
+- [Google Scholar](https://scholar.google.com/citations?user=jzp04ekAAAAJ) – Homepage if available
 
-**Optional — custom domain:** A domain like `arohsunday.com` improves ranking for name searches. Add a `CNAME` file in the repo root and configure DNS in GitHub Pages settings.
+**Optional – custom domain:** A domain like `arohsunday.com` improves ranking for name searches. Add a `CNAME` file in the repo root and configure DNS in GitHub Pages settings.
 
 ### SEO files included
 
