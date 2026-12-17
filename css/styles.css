@@ -240,18 +240,17 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .certs { columns: 3 300px; column-gap: 48px; }
 .certs li { padding-block: 10px; border-top: 1px solid var(--rule); break-inside: avoid; }
 
-/* Contact */
+/* Closing line, leading to the Say hello page */
 .contact { background: var(--rose); color: #fff; }
-.contact h2 { max-width: 14em; font-size: clamp(40px, 5.5vw, 78px); letter-spacing: -0.028em; }
-.contact p { margin-top: 20px; max-width: 34em; font-size: 20px; }
-.contact .available { margin: 0 0 16px; font-weight: 600; }
+.contact .wrap { display: grid; grid-template-columns: minmax(0, 1.5fr) auto; gap: 32px clamp(40px, 5.5vw, 80px); align-items: end; }
+.contact h2 { max-width: 11em; font-size: clamp(40px, 5.5vw, 78px); letter-spacing: -0.028em; }
+.contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; padding-bottom: 8px; font-size: 20px; font-weight: 600; }
 .contact a { color: #fff; }
 .contact a:hover { color: var(--pink); }
-.contact .mail { margin-top: 32px; padding: 15px 26px; border-color: #fff; background: #fff; color: var(--ink); font-size: 20px; }
-.contact .mail:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
-.contact ul { display: flex; flex-wrap: wrap; gap: 4px 32px; margin-top: 28px; }
-.contact li a { display: block; padding-block: 10px; font-weight: 600; }
+.contact .btn { padding: 15px 28px; border-color: #fff; background: #fff; color: var(--ink); }
+.contact .btn:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
 .contact :focus-visible { outline-color: #fff; }
+
 /* Say hello page */
 .hello { padding-block: clamp(40px, 5vw, 72px) clamp(64px, 8vw, 112px); }
 .hello [hidden] { display: none; }
@@ -260,6 +259,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .hello-head h1 { font-size: clamp(60px, 10.5vw, 148px); line-height: 0.95; letter-spacing: -0.045em; }
 .hello-head p { font-size: 20px; line-height: 1.45; }
 .hello-head .available { margin-bottom: 8px; font-size: 17px; font-weight: 600; color: var(--rose); }
+.hello-head .promise { margin-bottom: 10px; font-size: clamp(27px, 2.5vw, 34px); line-height: 1.12; letter-spacing: -0.02em; font-weight: 700; text-wrap: balance; }
 .hello-body { align-items: start; }
 .hello-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; padding: clamp(24px, 3.2vw, 44px); border: 1.5px solid var(--ink); border-radius: 4px; }
 .hello-form h2, .hello-form fieldset, .hello-form .wide { grid-column: 1 / -1; }
@@ -326,7 +326,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 }
 
 @media (max-width: 760px) {
-  .hero > .wrap:first-child, .verify .wrap, .about, .impact, .research-grid, .hello-head, .hello-body { grid-template-columns: minmax(0, 1fr); }
+  .hero > .wrap:first-child, .verify .wrap, .about, .impact, .research-grid, .contact .wrap, .hello-head, .hello-body { grid-template-columns: minmax(0, 1fr); }
   .hello-head, .hello-body { row-gap: 28px; }
   .hello-side { position: static; }
   .hero > .wrap:first-child { gap: 32px; padding-top: 28px; }

@@ -40,7 +40,6 @@
     sections.forEach((s) => {
       if (s.getBoundingClientRect().top <= line) current = s.id;
     });
-    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = 'contact';
     anchors.forEach((a) => {
       const on = a.dataset.nav === current;
       a.classList.toggle('active', on);
