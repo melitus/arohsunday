@@ -67,9 +67,11 @@ Seals need `https` or `localhost`, which GitHub Pages and the local preview both
 
 ## Say hello page
 
-`hello.html` has the contact form. GitHub Pages cannot send email by itself, so **Send message** opens the visitor's email app with the message filled in.
+`hello.html` has the contact form. GitHub Pages cannot send email by itself, so the form posts to [Web3Forms](https://web3forms.com), which emails each message to the address the access key belongs to.
 
-To send straight from the page, create a form at a service that accepts form posts and answers in JSON, such as Formspree, then replace the form's `action="mailto:…"` in `hello.html` with the `https://…` address it gives you. `js/hello.js` does the rest.
+- **The key** is the hidden `access_key` field in `hello.html`. It is meant to be public.
+- **To receive messages at another address,** create a new key for it at Web3Forms and replace the value.
+- **The free plan** covers 250 messages a month.
 
 ## Structure
 

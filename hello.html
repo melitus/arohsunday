@@ -73,9 +73,10 @@
       </header>
 
       <div class="hello-body">
-        <!-- Sending: with a mailto: action the visitor's email app opens with the message filled in.
-             To send straight from the page, replace the action with the https address of a form service. -->
-        <form class="hello-form" id="helloForm" action="mailto:asmelitus@gmail.com" method="post" enctype="text/plain">
+        <!-- Messages go to Web3Forms, which emails them to me. The access key is meant to be public. -->
+        <form class="hello-form" id="helloForm" action="https://api.web3forms.com/submit" method="post">
+          <input type="hidden" name="access_key" value="7f87da61-8bbe-4abc-9622-ef656a3073e1">
+          <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
           <h2>Send a message</h2>
 
           <fieldset>
@@ -111,7 +112,7 @@
 
           <div class="send wide">
             <button type="submit" class="btn solid" id="send">Send message</button>
-            <p id="sendNote">Opens your email app with everything filled in. This site keeps nothing.</p>
+            <p id="sendNote">Sent through Web3Forms. Your details are only used to reply to you.</p>
           </div>
           <div class="sent wide" role="status" id="sent"></div>
           <button type="button" class="btn wide" id="copyMessage" hidden>Copy the message</button>
@@ -139,6 +140,6 @@
   </footer>
 
   <script src="js/seal.js?v=20261216"></script>
-  <script src="js/hello.js?v=20261217"></script>
+  <script src="js/hello.js?v=20261217b"></script>
 </body>
 </html>

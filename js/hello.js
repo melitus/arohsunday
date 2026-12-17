@@ -53,12 +53,10 @@
 
   /* Form */
   const form = $('helloForm');
-  const direct = /^https:/.test(form.action);
   const { name, email, subject, message } = form.elements;
   const sent = $('sent');
   const copyMessage = $('copyMessage');
   form.noValidate = true;
-  if (direct) $('sendNote').textContent = 'Your details are only used to reply to you.';
 
   /* The example text in Subject and Message follows the chosen topic. */
   function showHints() {
@@ -101,21 +99,6 @@
     sent.classList.toggle('bad', Boolean(bad));
   }
 
-  /* Windows drops mailto links over about 2,000 characters, so a long message is copied instead. */
-  async function openEmail() {
-    const link = (text) => `mailto:${address}?subject=${encodeURIComponent(title())}&body=${encodeURIComponent(text.replace(/\n/g, '\r\n'))}`;
-    const long = link(body()).length > 1900;
-    const copied = long && await copy(body(), copyMessage);
-    const a = document.createElement('a');
-    a.href = long ? link('(Paste your message here)') : link(body());
-    a.click();
-    copyMessage.hidden = false;
-    if (long && !copied) say(`Your message is too long to pass to your email app. Select and copy it here, then send it to ${address}.`, true);
-    else say(long
-      ? `Your message is too long to pass to your email app, so it has been copied. Paste it into the new email and press send. If no email opened, send it to ${address}.`
-      : `Your email app should be open with the message ready. Press send there to finish. If nothing opened, copy the message and send it to ${address}.`);
-  }
-
   async function post() {
     const send = $('send');
     send.disabled = true;
@@ -123,12 +106,14 @@
     try {
       const data = new FormData(form);
       data.set('subject', title());
+      data.set('from_name', name.value.trim());
       const reply = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
-      if (!reply.ok) throw new Error(reply.status);
+      const result = await reply.json();
+      if (!result.success) throw new Error(result.message);
       form.reset();
       showHints();
       copyMessage.hidden = true;
-      say('Your message is on its way. Thank you for writing.');
+      say('Thank you, your message is on its way. I usually reply within 24 hours.');
     } catch {
       copyMessage.hidden = false;
       say(`Your message was not sent. Try again, or copy it and send it to ${address}.`, true);
@@ -144,8 +129,7 @@
       failed[0][0].focus();
       return;
     }
-    if (direct) post();
-    else openEmail();
+    post();
   });
   copyMessage.addEventListener('click', () => copy(`${title()}\n\n${body()}`, copyMessage));
 })();
