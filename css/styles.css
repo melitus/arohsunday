@@ -252,6 +252,62 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .contact ul { display: flex; flex-wrap: wrap; gap: 4px 32px; margin-top: 28px; }
 .contact li a { display: block; padding-block: 10px; font-weight: 600; }
 .contact :focus-visible { outline-color: #fff; }
+/* Say hello page */
+.hello { padding-block: clamp(40px, 5vw, 72px) clamp(64px, 8vw, 112px); }
+.hello [hidden] { display: none; }
+.hello-head, .hello-body { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); column-gap: clamp(40px, 5.5vw, 80px); }
+.hello-head { align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
+.hello-head h1 { font-size: clamp(60px, 10.5vw, 148px); line-height: 0.95; letter-spacing: -0.045em; }
+.hello-head p { font-size: 20px; line-height: 1.45; }
+.hello-head .available { margin-bottom: 8px; font-size: 17px; font-weight: 600; color: var(--rose); }
+.hello-body { align-items: start; }
+.hello-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; padding: clamp(24px, 3.2vw, 44px); border: 1.5px solid var(--ink); border-radius: 4px; }
+.hello-form h2, .hello-form fieldset, .hello-form .wide { grid-column: 1 / -1; }
+.hello-form h2, .call h2 { font-size: 30px; line-height: 1.15; letter-spacing: -0.015em; }
+.hello-form fieldset { margin: 0; padding: 0; border: 0; }
+.hello-form legend, .field label { padding: 0; margin-bottom: 8px; font-weight: 600; }
+.field label { display: block; }
+.field label span { font-weight: 400; color: var(--soft); }
+.topics { display: flex; flex-wrap: wrap; gap: 8px; }
+.topics label { position: relative; cursor: pointer; }
+.topics input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.topics span { display: block; padding: 9px 16px; border: 1.5px solid var(--rule); border-radius: 4px; font-size: 16px; font-weight: 600; }
+.topics label:hover span { border-color: var(--ink); }
+.topics input:checked + span { background: var(--deep); border-color: var(--deep); color: #fff; }
+.topics input:focus-visible + span { outline: 3px solid var(--rose); outline-offset: 3px; }
+.field input, .field textarea { display: block; width: 100%; padding: 12px 14px; border: 1.5px solid #7c8e88; border-radius: 4px; background: var(--tint); color: var(--ink); font: inherit; }
+.field textarea { min-height: 180px; resize: vertical; }
+.field ::placeholder { color: #5b6d67; opacity: 1; }
+.field input:focus, .field textarea:focus { background: #fff; border-color: var(--ink); }
+.field [aria-invalid] { border-color: var(--rose); }
+.field .error { margin-top: 6px; font-size: 16px; font-weight: 500; color: var(--rose); }
+.hello button { font: inherit; font-weight: 600; cursor: pointer; }
+.hello-form .btn { justify-self: start; background: none; }
+.hello-form .btn:hover { background: var(--ink); color: #fff; }
+.hello-form .btn.solid { padding: 14px 28px; background: var(--teal); font-size: 19px; }
+.hello-form .btn.solid:hover { background: var(--deep); }
+.hello-form .btn:disabled { opacity: 0.6; cursor: wait; }
+.send { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.send p { flex: 1 1 240px; font-size: 16px; line-height: 1.4; color: var(--soft); }
+.sent { padding: 14px 16px; border-radius: 4px; background: var(--mint); color: var(--deep); font-weight: 500; }
+.sent.bad { background: var(--pink); color: #5c0a28; }
+.sent:empty { display: none; }
+.call { padding: 28px; border-radius: 4px; background: var(--deep); color: #fff; }
+.call p { margin: 8px 0 20px; color: var(--on-deep); }
+.call button { min-height: 48px; padding: 0 20px; border: 1.5px solid #fff; border-radius: 4px; background: none; color: #fff; }
+.call button:hover { background: #fff; color: var(--ink); }
+.call :focus-visible { outline-color: var(--pink); }
+.hello-side { position: sticky; top: calc(var(--nav) + 24px); }
+.hello-side dl { margin-top: 28px; }
+.hello-side dl div { padding-block: 18px; border-top: 1px solid var(--rule); }
+.hello-side dl div:last-child { border-bottom: 1px solid var(--rule); }
+.hello-side dt { font-size: 16px; color: var(--soft); }
+.hello-side dd { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 2px; font-size: 19px; font-weight: 600; }
+.hello-side dd button { min-height: 44px; padding: 0 14px; border: 1.5px solid var(--ink); border-radius: 4px; background: none; color: var(--ink); font-size: 16px; }
+.hello-side dd button:hover { background: var(--ink); color: #fff; }
+.hello-side dd span { font-weight: 400; color: var(--soft); }
+.hello-side .profiles a { padding-block: 8px; }
+
 .footer { padding-block: 24px; background: var(--deep); color: var(--on-deep); font-size: 16px; }
 
 @media (max-width: 1080px) {
@@ -270,7 +326,9 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 }
 
 @media (max-width: 760px) {
-  .hero > .wrap:first-child, .verify .wrap, .about, .impact, .research-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero > .wrap:first-child, .verify .wrap, .about, .impact, .research-grid, .hello-head, .hello-body { grid-template-columns: minmax(0, 1fr); }
+  .hello-head, .hello-body { row-gap: 28px; }
+  .hello-side { position: static; }
   .hero > .wrap:first-child { gap: 32px; padding-top: 28px; }
   .hero-seal { justify-self: center; max-width: 320px; }
   .headline { font-size: 19px; }
@@ -288,6 +346,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 }
 
 @media (max-width: 480px) {
+  .hello-form { grid-template-columns: minmax(0, 1fr); padding: 22px 18px; }
   .now ol, .degrees { grid-template-columns: minmax(0, 1fr); }
   .now ol { margin-top: 36px; gap: 24px; }
   .path { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -301,6 +360,6 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 @media print {
-  .navbar, .verify, .map-scroll, .toggle-jobs, .actions { display: none; }
+  .navbar, .verify, .map-scroll, .toggle-jobs, .actions, .hello-form, .call { display: none; }
   main > section { padding-block: 24px; }
 }

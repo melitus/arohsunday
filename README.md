@@ -65,16 +65,24 @@ Each seal is drawn in the browser from the SHA-256 hash of a name, so the same t
 
 Seals need `https` or `localhost`, which GitHub Pages and the local preview both provide.
 
+## Say hello page
+
+`hello.html` has the contact form. GitHub Pages cannot send email by itself, so **Send message** opens the visitor's email app with the message filled in.
+
+To send straight from the page, create a form at a service that accepts form posts and answers in JSON, such as Formspree, then replace the form's `action="mailto:…"` in `hello.html` with the `https://…` address it gives you. `js/hello.js` does the rest.
+
 ## Structure
 
 ```
 ├── index.html              # Main page (SEO meta + JSON-LD)
+├── hello.html              # Say hello page (contact form)
 ├── robots.txt              # Crawler instructions
 ├── sitemap.xml             # URL map for search engines
 ├── css/styles.css
 ├── js/
 │   ├── seal.js             # Draws a seal from any text
-│   └── main.js             # Menu, seal check, job details, hero numbers
+│   ├── main.js             # Menu, seal check, job details, hero numbers
+│   └── hello.js            # Say hello page: form, copy buttons, local time
 ├── assets/
 │   └── images/
 │       ├── profile.jpg / .webp

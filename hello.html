@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Write to Aroh Sunday, senior backend engineer in Montreal, about a role, a project, research, or a talk.">
+  <meta name="author" content="Aroh Sunday">
+  <meta name="robots" content="index, follow">
+  <title>Say hello | Aroh Sunday</title>
+  <link rel="canonical" href="https://melitus.github.io/arohsunday/hello.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Say hello | Aroh Sunday">
+  <meta property="og:description" content="Write to Aroh Sunday, senior backend engineer in Montreal, about a role, a project, research, or a talk.">
+  <meta property="og:url" content="https://melitus.github.io/arohsunday/hello.html">
+  <meta property="og:site_name" content="Aroh Sunday">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://melitus.github.io/arohsunday/assets/images/profile.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": "https://melitus.github.io/arohsunday/hello.html#webpage",
+    "url": "https://melitus.github.io/arohsunday/hello.html",
+    "name": "Say hello | Aroh Sunday",
+    "isPartOf": { "@id": "https://melitus.github.io/arohsunday/#website" },
+    "about": { "@id": "https://melitus.github.io/arohsunday/#person" },
+    "inLanguage": "en-CA"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=20261217">
+  <link rel="icon" href="assets/images/favicon.jpg" type="image/jpeg">
+  <meta name="theme-color" content="#ffffff">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <svg width="0" height="0" class="defs" aria-hidden="true" focusable="false"><defs>
+    <linearGradient id="seal-ink" gradientUnits="userSpaceOnUse" x1="-70" y1="-70" x2="70" y2="70"><stop offset=".34" stop-color="#c2255c"/><stop offset=".66" stop-color="#0b6e69"/></linearGradient>
+  </defs></svg>
+
+  <nav class="navbar" id="navbar" aria-label="Main">
+    <div class="wrap">
+      <a href="index.html" class="logo"><span class="seal" data-seal="Aroh Sunday" data-stroke="1.4" aria-hidden="true"></span>Aroh Sunday</a>
+      <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#projects">Work</a></li>
+        <li><a href="index.html#publications">Research</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#stack">Stack</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="hello.html" class="active" aria-current="page">Say hello</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main" class="hello">
+    <div class="wrap">
+      <header class="hello-head">
+        <h1>Say hello.</h1>
+        <div>
+          <p class="available">Available for opportunities</p>
+          <p>Looking for a senior backend engineer or want to discuss distributed systems, production AI, or blockchain? I'd love to connect.</p>
+        </div>
+      </header>
+
+      <div class="hello-body">
+        <!-- Sending: with a mailto: action the visitor's email app opens with the message filled in.
+             To send straight from the page, replace the action with the https address of a form service. -->
+        <form class="hello-form" id="helloForm" action="mailto:asmelitus@gmail.com" method="post" enctype="text/plain">
+          <h2>Send a message</h2>
+
+          <fieldset>
+            <legend>What is it about?</legend>
+            <div class="topics">
+              <label><input type="radio" name="topic" value="Role or hiring" data-subject="Senior backend engineer, remote" data-message="The role, the team, and where you are in the process" checked><span>Role or hiring</span></label>
+              <label><input type="radio" name="topic" value="Project" data-subject="Moving our API to microservices" data-message="What you are building, where it stands, and when you need it"><span>Project</span></label>
+              <label><input type="radio" name="topic" value="Research" data-subject="Data quality in mobility streams" data-message="Your question, your group, and how you see us working together"><span>Research</span></label>
+              <label><input type="radio" name="topic" value="Speaking" data-subject="Talk on production AI, in person" data-message="The event, the audience, and the date"><span>Speaking</span></label>
+              <label><input type="radio" name="topic" value="Other" data-subject="A few words on the topic" data-message="Anything you would like to say"><span>Other</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="nameError">
+            <p class="error" id="nameError" hidden></p>
+          </div>
+          <div class="field">
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="emailError">
+            <p class="error" id="emailError" hidden></p>
+          </div>
+          <div class="field wide">
+            <label for="subject">Subject <span>(optional)</span></label>
+            <input id="subject" name="subject" type="text" placeholder="Senior backend engineer, remote">
+          </div>
+          <div class="field wide">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="7" required placeholder="The role, the team, and where you are in the process" aria-describedby="messageError"></textarea>
+            <p class="error" id="messageError" hidden></p>
+          </div>
+
+          <div class="send wide">
+            <button type="submit" class="btn solid" id="send">Send message</button>
+            <p id="sendNote">Opens your email app with everything filled in. This site keeps nothing.</p>
+          </div>
+          <div class="sent wide" role="status" id="sent"></div>
+          <button type="button" class="btn wide" id="copyMessage" hidden>Copy the message</button>
+        </form>
+
+        <div class="hello-side">
+          <section class="call" aria-labelledby="call-title">
+            <h2 id="call-title">Rather talk?</h2>
+            <p>Send me two or three times that suit you, with your time zone.</p>
+            <button type="button" id="askCall">Ask for a call</button>
+          </section>
+          <dl>
+            <div><dt>Email</dt><dd><a id="mailLink" href="mailto:asmelitus@gmail.com">asmelitus@gmail.com</a> <button type="button" id="copyEmail">Copy</button></dd></div>
+            <div><dt>Based in</dt><dd>Montreal, Quebec, Canada<span id="localTime"></span></dd></div>
+            <div><dt>Profiles</dt><dd class="profiles"><a href="https://www.linkedin.com/in/arohsunday" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://github.com/melitus" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="https://scholar.google.com/citations?user=jzp04ekAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap"><p>&copy; 2026 Aroh Sunday. Built with intent.</p></div>
+  </footer>
+
+  <script src="js/seal.js?v=20261216"></script>
+  <script src="js/hello.js?v=20261217"></script>
+</body>
+</html>
