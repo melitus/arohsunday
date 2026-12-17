@@ -19,6 +19,7 @@
   --line-ai: #0b6e69;
   --line-teaching: #d98a00;
   --nav: 64px;
+  --pill: 999px;
   --gutter: clamp(20px, 5vw, 64px);
 }
 
@@ -56,7 +57,7 @@ main > section { padding-block: clamp(56px, 6.4vw, 92px); }
 .seal.light path { stroke: url(#seal-light); }
 
 /* Small shared pieces */
-.btn { display: inline-block; padding: 12px 22px; border: 1.5px solid var(--ink); border-radius: 4px; color: var(--ink); font-weight: 600; text-decoration: none; }
+.btn { display: inline-block; padding: 12px 22px; border: 1.5px solid var(--ink); border-radius: var(--pill); color: var(--ink); font-weight: 600; text-decoration: none; }
 .btn:hover { background: var(--ink); color: #fff; }
 .btn.solid { background: var(--teal); border-color: var(--teal); color: #fff; }
 .btn.solid:hover { background: var(--deep); border-color: var(--deep); }
@@ -75,7 +76,7 @@ main > section { padding-block: clamp(56px, 6.4vw, 92px); }
 .nav-links a { display: block; padding-block: 10px; color: var(--ink); text-decoration: none; border-bottom: 2px solid transparent; }
 .nav-links a:hover { color: var(--teal); }
 .nav-links a.active { border-color: var(--rose); }
-.nav-toggle { display: none; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--ink); border-radius: 4px; background: none; color: var(--ink); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.nav-toggle { display: none; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--ink); border-radius: var(--pill); background: none; color: var(--ink); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
 
 /* Hero */
 .hero > .wrap:first-child { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-block: 20px 36px; }
@@ -101,7 +102,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .verify label { display: block; margin-bottom: 8px; font-weight: 600; }
 .try { display: flex; flex-wrap: wrap; gap: 10px; }
 .try input { flex: 1 1 220px; min-height: 52px; padding: 0 16px; border: 0; border-radius: 4px; background: #fff; color: var(--ink); font: inherit; font-size: 20px; font-weight: 600; }
-.try button { min-height: 52px; padding: 0 20px; border: 1.5px solid #fff; border-radius: 4px; background: none; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.try button { min-height: 52px; padding: 0 20px; border: 1.5px solid #fff; border-radius: var(--pill); background: none; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
 .try button:hover { background: #fff; color: var(--ink); }
 .verify :focus-visible, .now :focus-visible { outline-color: var(--pink); }
 .verify-seals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 28px; }
@@ -198,7 +199,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .map .two a::before { height: 120px; background: var(--pink); }
 
 /* Experience: the jobs */
-.toggle-jobs { margin-top: 28px; min-height: 44px; padding: 0 18px; border: 1.5px solid var(--ink); border-radius: 4px; background: none; color: var(--ink); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.toggle-jobs { margin-top: 28px; min-height: 44px; padding: 0 18px; border: 1.5px solid var(--ink); border-radius: var(--pill); background: none; color: var(--ink); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
 .toggle-jobs:hover { background: var(--ink); color: #fff; }
 .jobs { margin-top: 20px; }
 .job { border-top: 1px solid var(--rule); }
@@ -271,7 +272,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .topics { display: flex; flex-wrap: wrap; gap: 8px; }
 .topics label { position: relative; cursor: pointer; }
 .topics input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.topics span { display: block; padding: 9px 16px; border: 1.5px solid var(--rule); border-radius: 4px; font-size: 16px; font-weight: 600; }
+.topics span { display: block; padding: 9px 16px; border: 1.5px solid var(--rule); border-radius: var(--pill); font-size: 16px; font-weight: 600; }
 .topics label:hover span { border-color: var(--ink); }
 .topics input:checked + span { background: var(--deep); border-color: var(--deep); color: #fff; }
 .topics input:focus-visible + span { outline: 3px solid var(--rose); outline-offset: 3px; }
@@ -294,7 +295,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .sent:empty { display: none; }
 .call { padding: 28px; border-radius: 4px; background: var(--deep); color: #fff; }
 .call p { margin: 8px 0 20px; color: var(--on-deep); }
-.call button { min-height: 48px; padding: 0 20px; border: 1.5px solid #fff; border-radius: 4px; background: none; color: #fff; }
+.call button { min-height: 48px; padding: 0 20px; border: 1.5px solid #fff; border-radius: var(--pill); background: none; color: #fff; }
 .call button:hover { background: #fff; color: var(--ink); }
 .call :focus-visible { outline-color: var(--pink); }
 .hello-side { position: sticky; top: calc(var(--nav) + 24px); }
@@ -303,7 +304,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .hello-side dl div:last-child { border-bottom: 1px solid var(--rule); }
 .hello-side dt { font-size: 16px; color: var(--soft); }
 .hello-side dd { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 2px; font-size: 19px; font-weight: 600; }
-.hello-side dd button { min-height: 44px; padding: 0 14px; border: 1.5px solid var(--ink); border-radius: 4px; background: none; color: var(--ink); font-size: 16px; }
+.hello-side dd button { min-height: 44px; padding: 0 18px; border: 1.5px solid var(--ink); border-radius: var(--pill); background: none; color: var(--ink); font-size: 16px; }
 .hello-side dd button:hover { background: var(--ink); color: #fff; }
 .hello-side dd span { font-weight: 400; color: var(--soft); }
 .hello-side .profiles a { padding-block: 8px; }
