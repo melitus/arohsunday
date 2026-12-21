@@ -94,6 +94,28 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .stats dd { font-size: clamp(40px, 4.4vw, 60px); line-height: 1; letter-spacing: -0.03em; font-weight: 700; }
 .stats dt { margin-top: 8px; }
 
+/* At a glance: the short version, right under the hero */
+.glance { background: var(--tint); }
+main > .glance { padding-block: clamp(40px, 4.6vw, 64px); }
+.glance h2 { font-size: clamp(28px, 2.8vw, 38px); }
+.glance-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 40px; margin-top: 24px; }
+.glance article { padding-top: 14px; border-top: 1.5px solid var(--ink); }
+.glance h3 { font-size: 16px; color: var(--rose); }
+.glance ul { display: grid; gap: 10px; margin-top: 8px; font-size: 17px; line-height: 1.4; }
+.glance .numbers b { display: block; font-size: 34px; line-height: 1.05; letter-spacing: -0.03em; }
+.glance-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--rule); }
+.glance-foot p { font-size: 18px; }
+.glance-foot p a { font-weight: 600; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; }
+.jump a { display: inline-flex; align-items: baseline; gap: 6px; padding: 9px 16px; border: 1.5px solid var(--ink); border-radius: var(--pill); color: var(--ink); font-size: 16px; font-weight: 600; text-decoration: none; }
+.jump a span { font-weight: 400; color: var(--soft); }
+.jump a:hover { background: var(--ink); color: #fff; }
+.jump a:hover span { color: var(--on-deep); }
+
+/* Long lists: the rest stays folded until asked for */
+.folded > .extra { display: none; }
+.extra:focus { outline: none; }
+
 /* Seal check */
 .verify, .now { background: var(--deep); color: #fff; }
 .verify .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px 80px; align-items: center; }
@@ -199,8 +221,8 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 .map .two a::before { height: 120px; background: var(--pink); }
 
 /* Experience: the jobs */
-.toggle-jobs { margin-top: 28px; min-height: 44px; padding: 0 18px; border: 1.5px solid var(--ink); border-radius: var(--pill); background: none; color: var(--ink); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
-.toggle-jobs:hover { background: var(--ink); color: #fff; }
+.toggle-jobs, .fold-btn { margin-top: 28px; min-height: 44px; padding: 0 18px; border: 1.5px solid var(--ink); border-radius: var(--pill); background: none; color: var(--ink); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.toggle-jobs:hover, .fold-btn:hover { background: var(--ink); color: #fff; }
 .jobs { margin-top: 20px; }
 .job { border-top: 1px solid var(--rule); }
 .job:last-child { border-bottom: 1px solid var(--rule); }
@@ -319,7 +341,7 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
   .nav-links a, .nav-links a.active { border: 0; padding-block: 12px; }
   .nav-links a.active { color: var(--rose); }
   .projects { grid-template-columns: minmax(0, 1fr); }
-  .now ol, .degrees { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .now ol, .degrees, .glance-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .path { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .job summary { grid-template-columns: 34px 180px minmax(0, 1fr); }
   .job-body { margin-left: 214px; }
@@ -342,13 +364,16 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
   .job .lines { grid-row: 1 / 3; }
   .job .when { grid-row: 2; margin-top: 4px; }
   .job-body { margin-left: 38px; }
+  .job:not([open]) .desc { display: none; }
+  .job:not([open]) summary { padding-bottom: 20px; }
   .stack div { grid-template-columns: minmax(0, 1fr); }
   .stack .tags { font-size: 18px; }
 }
 
 @media (max-width: 480px) {
   .hello-form { grid-template-columns: minmax(0, 1fr); padding: 22px 18px; }
-  .now ol, .degrees { grid-template-columns: minmax(0, 1fr); }
+  .now ol, .degrees, .glance-grid { grid-template-columns: minmax(0, 1fr); }
+  .glance-grid { gap: 20px; }
   .now ol { margin-top: 36px; gap: 24px; }
   .path { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .actions { gap: 8px; }
@@ -361,6 +386,6 @@ h1 span { display: block; margin-bottom: 14px; font-size: clamp(22px, 2vw, 28px)
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 @media print {
-  .navbar, .verify, .map-scroll, .toggle-jobs, .actions, .hello-form, .call { display: none; }
+  .navbar, .verify, .map-scroll, .toggle-jobs, .fold-btn, .jump, .actions, .hello-form, .call { display: none; }
   main > section { padding-block: 24px; }
 }

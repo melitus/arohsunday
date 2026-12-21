@@ -111,7 +111,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261217c">
+  <link rel="stylesheet" href="css/styles.css?v=20261222">
   <link rel="icon" href="assets/images/favicon.jpg" type="image/jpeg">
   <meta name="theme-color" content="#ffffff">
 </head>
@@ -170,6 +170,53 @@
   </header>
 
   <main id="main">
+    <section class="glance" id="glance" aria-labelledby="glance-title">
+      <div class="wrap">
+        <h2 id="glance-title">At a glance</h2>
+        <div class="glance-grid">
+          <article>
+            <h3>Now</h3>
+            <ul>
+              <li>Research intern at <strong>BusPas</strong> through Mitacs, building MAS-DQA</li>
+              <li><a href="https://se4ai.org/" target="_blank" rel="noopener noreferrer">SE4AI CREATE</a> Graduate Fellow at <strong>Polytechnique Montréal</strong></li>
+            </ul>
+          </article>
+          <article>
+            <h3>Led</h3>
+            <ul>
+              <li>CTO and co-founder of <strong>DryvAfrica</strong>, bus booking across 20+ operators</li>
+              <li>Senior blockchain engineer at <strong>Dymaxion</strong>, Estonia</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Results</h3>
+            <ul class="numbers">
+              <li><b>10×</b>traffic scale after the move to microservices at CribMD</li>
+              <li><b>85%</b>fewer data errors with MAS-DQA at BusPas</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Recognized</h3>
+            <ul>
+              <li>Selected for the XRPL Commons Aquarium residency, Paris</li>
+              <li>Featured in XRPL Commons Magazine</li>
+              <li>13+ certifications, from AWS to Solidity</li>
+            </ul>
+          </article>
+        </div>
+        <div class="glance-foot">
+          <p><strong>Open to</strong> senior backend roles, collaboration, research and mentoring. <a href="hello.html">Say hello</a></p>
+          <nav class="jump" aria-label="Jump to a section">
+            <a href="#projects">Work <span>17 projects</span></a>
+            <a href="#experience">Experience <span>11 roles</span></a>
+            <a href="#publications">Research</a>
+            <a href="#education">Education</a>
+            <a href="#stack">Stack</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
     <section class="verify" id="verify" aria-labelledby="verify-title">
       <div class="wrap">
         <div class="verify-text">
@@ -257,7 +304,7 @@
         <p class="sub">Selected projects and research collaborations across industry, academia, and blockchain. Each one carries a seal drawn from its name.</p>
         <div class="group">
           <h3>Nine built for trust</h3>
-          <div class="projects">
+          <div class="projects" id="trustProjects" data-fold="4" data-fold-phone="3" data-fold-label="9 trust projects">
             <article class="project">
               <div class="seal" data-seal="GameVoc Africa" aria-hidden="true"></div>
               <div>
@@ -347,7 +394,7 @@
         </div>
         <div class="group">
           <h3>Eight built for scale</h3>
-          <div class="projects">
+          <div class="projects" id="scaleProjects" data-fold="4" data-fold-phone="3" data-fold-label="8 scale projects">
             <article class="project">
               <div class="seal" data-seal="BusPas" aria-hidden="true"></div>
               <div>
@@ -485,7 +532,7 @@
           <li style="grid-column:11;grid-row:3 / 5" class="hub two"><a href="#buspas"><b>BusPas</b><span>Montréal, now</span></a></li>
         </ul>
         </nav>
-        <button type="button" class="toggle-jobs" id="toggleJobs" aria-expanded="true" hidden>Close all details</button>
+        <button type="button" class="toggle-jobs" id="toggleJobs" aria-expanded="false" hidden>Open all 11 roles</button>
         <div class="jobs">
           <details class="job" id="buspas" open>
             <summary>
@@ -700,7 +747,7 @@
           <article><h4>Academic Excellence Award</h4><p class="meta">NsukkaUSA Inc · Dec 2012</p><p>In recognition of outstanding academic achievement.</p></article>
         </div>
         <h3 class="block-title">Certifications</h3>
-        <ul class="certs">
+        <ul class="certs" id="certList" data-fold-phone="5" data-fold-label="13 certifications">
           <li>Diploma in Computer Engineering</li>
           <li>Project Management – Primavera P6 and MS Project</li>
           <li>MongoDB M103: Basic Cluster Administration</li>
@@ -734,6 +781,6 @@
   </footer>
 
   <script src="js/seal.js?v=20261216"></script>
-  <script src="js/main.js?v=20261217"></script>
+  <script src="js/main.js?v=20261222"></script>
 </body>
 </html>
